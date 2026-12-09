@@ -94,10 +94,10 @@ Avg Order Value = DIVIDE([Net Revenue], [Orders])
 │   └── ecommerce_orders_dataset.csv
 ├── images/
 │   └── dashboard.png
-├── ecommerce_dashboard.pbix
+├── Ecommerce_Dashboard.pbix
 └── README.md
 ```
 
 ## Author
 
-[Your name](https://github.com/your-username) | [LinkedIn](https://linkedin.com/in/your-profile)
+[Yash Shirgaonkar](https://github.com/YashShirgaonkar) | [LinkedIn](https://www.linkedin.com/in/yashshirgaonkar/)
