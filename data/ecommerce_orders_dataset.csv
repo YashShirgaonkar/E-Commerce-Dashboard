@@ -1,0 +1,501 @@
+order_id,customer_id,customer_name,age,gender,city,state,loyalty_tier,order_date,delivery_date,product_category,unit_price_inr,quantity,discount_pct,total_amount_inr,payment_method,sales_channel,order_status,customer_rating,is_repeat_customer
+ORD100000,CUST1218,Riya Sharma,59,Female,Bengaluru,Karnataka,Bronze,2025-01-03,,Clothing,828.3,4,0,3909.58,UPI,Marketplace,Processing,,No
+ORD100001,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2025-01-04,2025-01-11,Beauty,1359.66,1,0,1604.4,UPI,Marketplace,Delivered,4.0,Yes
+ORD100002,CUST1130,Sanjay Verma,39,Male,Hyderabad,Telangana,Silver,2025-01-04,2025-01-07,Beauty,1669.38,1,10,1772.88,UPI,Mobile App,Delivered,5.0,Yes
+ORD100003,CUST1238,Suresh Deshmukh,33,Male,Mumbai,Maharashtra,Bronze,2025-01-06,2025-01-09,Books,868.27,1,20,819.65,Credit Card,Mobile App,Delivered,5.0,No
+ORD100004,CUST1234,Neha Sharma,33,Female,Ahmedabad,Gujarat,Platinum,2025-01-11,2025-01-13,Sports,7418.28,1,5,8315.89,Credit Card,Mobile App,Delivered,3.0,Yes
+ORD100005,CUST1007,Divya Singh,52,Female,Bengaluru,Karnataka,Bronze,2025-01-12,,Electronics,33654.0,1,0,39711.72,Cash on Delivery,Website,Processing,,No
+ORD100006,CUST1031,Priya Kulkarni,53,Female,Mumbai,Maharashtra,Bronze,2025-01-13,,Home & Kitchen,10972.8,1,10,11653.11,Debit Card,Website,Processing,,No
+ORD100007,CUST1196,Ananya Joshi,47,Female,Bengaluru,Karnataka,Bronze,2025-01-17,2025-01-21,Clothing,3044.18,1,5,3412.53,UPI,Mobile App,Delivered,5.0,Yes
+ORD100008,CUST1237,Meera Deshmukh,49,Female,Mumbai,Maharashtra,Silver,2025-01-17,2025-01-21,Toys,2306.42,2,15,4626.68,UPI,Mobile App,Delivered,1.0,No
+ORD100009,CUST1251,Riya Deshmukh,19,Female,Ahmedabad,Gujarat,Gold,2025-01-23,,Sports,787.96,3,5,2649.91,UPI,Website,Shipped,,No
+ORD100010,CUST1212,Nikhil Sharma,30,Male,Ahmedabad,Gujarat,Silver,2025-01-25,2025-02-01,Home & Kitchen,723.8,1,10,768.68,UPI,Website,Delivered,5.0,No
+ORD100011,CUST1103,Pooja Patil,60,Female,Delhi,Delhi,Bronze,2025-01-28,2025-02-03,Clothing,2172.91,1,15,2179.43,Debit Card,Mobile App,Delivered,5.0,No
+ORD100012,CUST1288,Neha Deshmukh,23,Female,Bengaluru,Karnataka,Bronze,2025-02-01,2025-02-02,Home & Kitchen,9036.76,1,20,8530.7,UPI,Website,Delivered,4.0,Yes
+ORD100013,CUST1250,Meera Reddy,32,Female,Jaipur,Rajasthan,Bronze,2025-02-02,,Home & Kitchen,6540.63,1,20,6174.35,UPI,Mobile App,Shipped,,Yes
+ORD100014,CUST1029,Priya Gupta,31,Female,Jaipur,Rajasthan,Gold,2025-02-05,2025-02-11,Electronics,26004.26,2,20,49096.04,Cash on Delivery,Website,Delivered,4.0,No
+ORD100015,CUST1269,Suresh Nair,20,Male,Pune,Maharashtra,Bronze,2025-02-05,2025-02-10,Electronics,42449.46,4,20,160289.16,UPI,Website,Delivered,5.0,Yes
+ORD100016,CUST1170,Amit Joshi,60,Male,Kolkata,West Bengal,Gold,2025-02-09,,Books,875.93,1,20,826.88,UPI,Mobile App,Cancelled,,No
+ORD100017,CUST1243,Isha Khan,38,Female,Mumbai,Maharashtra,Gold,2025-02-10,,Toys,1168.76,1,10,1241.22,Credit Card,Marketplace,Shipped,,Yes
+ORD100018,CUST1054,Meera Joshi,49,Female,Bengaluru,Karnataka,Platinum,2025-02-11,,Clothing,2212.79,1,20,2088.87,UPI,Mobile App,Cancelled,,Yes
+ORD100019,CUST1191,Rahul Singh,43,Male,Ahmedabad,Gujarat,Silver,2025-02-11,2025-02-18,Clothing,3650.8,1,15,3661.75,Credit Card,Social Media,Delivered,3.0,No
+ORD100020,CUST1258,Sanjay Nair,30,Male,Hyderabad,Telangana,Silver,2025-02-12,2025-02-14,Home & Kitchen,7778.79,1,0,9178.97,Cash on Delivery,Marketplace,Delivered,4.0,No
+ORD100021,CUST1175,Aarav Gupta,64,Male,Jaipur,Rajasthan,Bronze,2025-02-16,2025-02-17,Home & Kitchen,1432.01,2,25,2534.66,Net Banking,Mobile App,Delivered,3.0,No
+ORD100022,CUST1278,Ananya Shinde,29,Female,Delhi,Delhi,Bronze,2025-02-18,2025-02-20,Clothing,4549.89,1,25,4026.65,Credit Card,Website,Delivered,4.0,Yes
+ORD100023,CUST1255,Divya Kulkarni,21,Female,Delhi,Delhi,Bronze,2025-02-18,,Clothing,3663.97,4,0,17293.94,UPI,Mobile App,Shipped,,Yes
+ORD100024,CUST1116,Meera Deshmukh,52,Female,Kolkata,West Bengal,Silver,2025-02-20,,Electronics,25355.3,1,25,22439.44,UPI,Mobile App,Processing,,Yes
+ORD100025,CUST1156,Arjun Khan,34,Male,Ahmedabad,Gujarat,Platinum,2025-02-20,2025-02-24,Clothing,2539.98,1,0,2997.18,Debit Card,Mobile App,Delivered,3.0,No
+ORD100026,CUST1168,Rohan Deshmukh,64,Male,Hyderabad,Telangana,Bronze,2025-02-26,2025-03-04,Electronics,26846.69,1,10,28511.18,Debit Card,Mobile App,Delivered,5.0,No
+ORD100027,CUST1162,Vikram Khan,34,Male,Pune,Maharashtra,Bronze,2025-03-01,2025-03-02,Home & Kitchen,7571.06,4,5,33948.63,UPI,Mobile App,Delivered,4.0,No
+ORD100028,CUST1093,Aarav Iyer,18,Male,Mumbai,Maharashtra,Bronze,2025-03-02,2025-03-03,Books,316.47,4,10,1344.36,Net Banking,Mobile App,Delivered,4.0,Yes
+ORD100029,CUST1242,Vikram Shinde,62,Male,Bengaluru,Karnataka,Gold,2025-03-04,2025-03-11,Electronics,16868.1,1,15,16918.7,UPI,Social Media,Delivered,4.0,No
+ORD100030,CUST1014,Rahul Mehta,21,Male,Nagpur,Maharashtra,Platinum,2025-03-05,2025-03-12,Home & Kitchen,8244.9,5,15,41348.17,UPI,Website,Delivered,4.0,Yes
+ORD100031,CUST1251,Riya Deshmukh,19,Female,Ahmedabad,Gujarat,Gold,2025-03-10,2025-03-16,Electronics,37448.86,1,10,39770.69,UPI,Mobile App,Delivered,5.0,No
+ORD100032,CUST1240,Riya Khan,55,Female,Bengaluru,Karnataka,Bronze,2025-03-11,2025-03-12,Beauty,212.85,2,20,401.86,Cash on Delivery,Marketplace,Delivered,5.0,Yes
+ORD100033,CUST1229,Karan Gupta,55,Male,Pune,Maharashtra,Platinum,2025-03-11,2025-03-15,Clothing,3241.24,5,10,17210.98,Wallet,Mobile App,Delivered,4.0,Yes
+ORD100034,CUST1252,Arjun Deshmukh,20,Male,Chennai,Tamil Nadu,Bronze,2025-03-11,2025-03-17,Home & Kitchen,11302.11,2,10,24005.68,Net Banking,Website,Delivered,4.0,No
+ORD100035,CUST1034,Sanjay Patil,48,Male,Ahmedabad,Gujarat,Gold,2025-03-16,2025-03-17,Beauty,692.45,1,15,694.53,UPI,Website,Delivered,3.0,Yes
+ORD100036,CUST1268,Suresh Mehta,55,Male,Mumbai,Maharashtra,Gold,2025-03-17,2025-03-22,Beauty,1923.07,1,20,1815.38,UPI,Website,Delivered,4.0,Yes
+ORD100037,CUST1099,Neha Joshi,19,Female,Kolkata,West Bengal,Bronze,2025-03-18,2025-03-24,Beauty,3073.42,4,5,13781.22,Credit Card,Website,Delivered,5.0,No
+ORD100038,CUST1081,Sanjay Khan,53,Male,Nagpur,Maharashtra,Gold,2025-03-18,2025-03-23,Clothing,2977.72,1,20,2810.97,Credit Card,Marketplace,Delivered,5.0,Yes
+ORD100039,CUST1051,Rohan Deshmukh,37,Male,Ahmedabad,Gujarat,Bronze,2025-03-19,2025-03-26,Electronics,9966.33,3,15,29988.69,UPI,Marketplace,Delivered,5.0,Yes
+ORD100040,CUST1159,Sneha Singh,35,Female,Nagpur,Maharashtra,Gold,2025-03-20,2025-03-21,Books,804.74,3,10,2563.9,UPI,Mobile App,Delivered,4.0,Yes
+ORD100041,CUST1140,Aarav Shinde,43,Male,Kolkata,West Bengal,Bronze,2025-03-21,2025-03-22,Toys,2165.99,1,20,2044.69,Credit Card,Social Media,Delivered,5.0,No
+ORD100042,CUST1051,Rohan Deshmukh,37,Male,Ahmedabad,Gujarat,Bronze,2025-03-24,,Home & Kitchen,9169.02,1,10,9737.5,Cash on Delivery,Website,Cancelled,,Yes
+ORD100043,CUST1130,Sanjay Verma,39,Male,Hyderabad,Telangana,Silver,2025-03-24,2025-03-28,Toys,2922.98,1,20,2759.29,Credit Card,Marketplace,Delivered,5.0,Yes
+ORD100044,CUST1061,Nikhil Patil,62,Male,Nagpur,Maharashtra,Silver,2025-03-24,2025-03-29,Toys,2199.37,3,5,7396.48,UPI,Website,Delivered,4.0,No
+ORD100045,CUST1083,Amit Reddy,56,Male,Bengaluru,Karnataka,Silver,2025-03-27,2025-04-02,Electronics,28603.61,2,0,67504.52,Debit Card,Mobile App,Delivered,5.0,No
+ORD100046,CUST1031,Priya Kulkarni,53,Female,Mumbai,Maharashtra,Bronze,2025-03-28,2025-04-02,Beauty,2586.96,1,10,2747.35,UPI,Social Media,Delivered,5.0,No
+ORD100047,CUST1122,Aarav Sharma,44,Male,Jaipur,Rajasthan,Platinum,2025-03-31,2025-04-06,Books,729.67,2,20,1377.62,Cash on Delivery,Mobile App,Delivered,4.0,No
+ORD100048,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2025-03-31,2025-04-04,Toys,2616.55,1,20,2470.02,Credit Card,Website,Delivered,4.0,Yes
+ORD100049,CUST1139,Rahul Singh,37,Male,Nagpur,Maharashtra,Bronze,2025-03-31,2025-04-05,Sports,2821.83,1,0,3329.76,UPI,Website,Delivered,2.0,No
+ORD100050,CUST1115,Sneha Kulkarni,32,Female,Pune,Maharashtra,Bronze,2025-03-31,,Electronics,10374.57,1,5,11629.89,UPI,Marketplace,Shipped,,Yes
+ORD100051,CUST1013,Neha Mehta,59,Female,Delhi,Delhi,Platinum,2025-04-02,2025-04-05,Home & Kitchen,6823.73,5,0,40260.01,UPI,Website,Delivered,5.0,Yes
+ORD100052,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2025-04-02,2025-04-07,Electronics,19777.08,2,0,46673.91,UPI,Mobile App,Delivered,5.0,No
+ORD100053,CUST1084,Rohan Mehta,36,Male,Chennai,Tamil Nadu,Bronze,2025-04-02,2025-04-04,Sports,6023.53,1,15,6041.6,Debit Card,Marketplace,Delivered,2.0,Yes
+ORD100054,CUST1143,Priya Deshmukh,45,Female,Hyderabad,Telangana,Silver,2025-04-04,,Home & Kitchen,5384.87,1,15,5401.02,Credit Card,Mobile App,Processing,,No
+ORD100055,CUST1093,Aarav Iyer,18,Male,Mumbai,Maharashtra,Bronze,2025-04-05,2025-04-07,Home & Kitchen,5350.67,1,5,5998.1,Credit Card,Mobile App,Delivered,5.0,No
+ORD100056,CUST1124,Nikhil Singh,59,Male,Hyderabad,Telangana,Silver,2025-04-09,2025-04-16,Electronics,31057.61,1,5,34815.58,UPI,Mobile App,Delivered,5.0,Yes
+ORD100057,CUST1251,Riya Deshmukh,19,Female,Ahmedabad,Gujarat,Gold,2025-04-09,2025-04-16,Books,210.59,1,15,211.22,Net Banking,Marketplace,Delivered,4.0,Yes
+ORD100058,CUST1259,Kavita Reddy,42,Female,Hyderabad,Telangana,Gold,2025-04-14,,Toys,889.52,2,0,2099.27,UPI,Mobile App,Shipped,,Yes
+ORD100059,CUST1113,Divya Verma,58,Female,Chennai,Tamil Nadu,Platinum,2025-04-15,2025-04-21,Electronics,37303.44,1,5,41817.16,UPI,Mobile App,Delivered,4.0,No
+ORD100060,CUST1149,Aarav Singh,46,Male,Ahmedabad,Gujarat,Bronze,2025-04-19,2025-04-20,Clothing,1163.57,1,10,1235.71,Credit Card,Website,Delivered,5.0,Yes
+ORD100061,CUST1174,Sanjay Gupta,60,Male,Kolkata,West Bengal,Gold,2025-04-20,,Home & Kitchen,1017.26,1,5,1140.35,Net Banking,Marketplace,Returned,,No
+ORD100062,CUST1058,Rahul Reddy,43,Male,Jaipur,Rajasthan,Silver,2025-04-22,,Books,437.96,1,0,516.79,Debit Card,Marketplace,Processing,,Yes
+ORD100063,CUST1108,Aarav Patil,37,Male,Nagpur,Maharashtra,Gold,2025-04-23,,Sports,2833.85,1,0,3343.94,UPI,Mobile App,Shipped,,Yes
+ORD100064,CUST1026,Vikram Shinde,23,Male,Delhi,Delhi,Bronze,2025-04-23,2025-04-28,Home & Kitchen,5638.09,1,5,6320.3,Net Banking,Website,Delivered,4.0,No
+ORD100065,CUST1044,Meera Jadhav,60,Female,Nagpur,Maharashtra,Silver,2025-04-23,2025-04-30,Sports,2622.2,3,25,6961.94,Wallet,Social Media,Delivered,5.0,Yes
+ORD100066,CUST1249,Aarav Joshi,22,Male,Kolkata,West Bengal,Gold,2025-04-24,2025-04-25,Clothing,2505.58,1,0,2956.58,Wallet,Website,Delivered,3.0,Yes
+ORD100067,CUST1048,Kavita Nair,33,Female,Bengaluru,Karnataka,Gold,2025-04-24,2025-04-26,Sports,1398.88,1,20,1320.54,UPI,Mobile App,Delivered,5.0,No
+ORD100068,CUST1198,Rahul Mehta,19,Male,Delhi,Delhi,Gold,2025-04-26,,Electronics,14019.69,1,15,14061.75,UPI,Mobile App,Processing,,Yes
+ORD100069,CUST1141,Karan Deshmukh,24,Male,Mumbai,Maharashtra,Silver,2025-04-29,2025-05-02,Electronics,42498.95,1,25,37611.57,Cash on Delivery,Mobile App,Delivered,4.0,No
+ORD100070,CUST1112,Amit Patil,55,Male,Chennai,Tamil Nadu,Silver,2025-04-29,2025-05-05,Beauty,3146.59,1,15,3156.03,UPI,Website,Delivered,4.0,Yes
+ORD100071,CUST1019,Kavita Khan,39,Female,Bengaluru,Karnataka,Silver,2025-04-29,,Electronics,27976.7,2,10,59422.51,UPI,Marketplace,Returned,,No
+ORD100072,CUST1265,Karan Iyer,23,Male,Jaipur,Rajasthan,Gold,2025-05-01,2025-05-06,Home & Kitchen,4146.72,1,15,4159.16,Wallet,Marketplace,Delivered,4.0,No
+ORD100073,CUST1039,Pooja Khan,19,Female,Chennai,Tamil Nadu,Bronze,2025-05-02,2025-05-04,Sports,4793.8,2,5,10747.7,Cash on Delivery,Website,Delivered,4.0,No
+ORD100074,CUST1001,Suresh Deshmukh,40,Male,Nagpur,Maharashtra,Bronze,2025-05-02,2025-05-09,Books,428.78,1,15,430.07,Cash on Delivery,Mobile App,Delivered,3.0,Yes
+ORD100075,CUST1110,Aarav Singh,43,Male,Kolkata,West Bengal,Silver,2025-05-03,2025-05-08,Electronics,35550.12,2,15,71313.54,Debit Card,Website,Delivered,1.0,Yes
+ORD100076,CUST1150,Priya Sharma,20,Female,Pune,Maharashtra,Silver,2025-05-03,2025-05-06,Electronics,33229.35,2,5,74500.2,Cash on Delivery,Mobile App,Delivered,5.0,No
+ORD100077,CUST1096,Suresh Shinde,30,Male,Chennai,Tamil Nadu,Silver,2025-05-03,2025-05-07,Electronics,30531.76,1,0,36027.48,UPI,Website,Delivered,5.0,Yes
+ORD100078,CUST1096,Suresh Shinde,30,Male,Chennai,Tamil Nadu,Silver,2025-05-04,,Sports,2278.86,1,0,2689.05,UPI,Marketplace,Processing,,Yes
+ORD100079,CUST1168,Rohan Deshmukh,64,Male,Hyderabad,Telangana,Bronze,2025-05-08,2025-05-15,Clothing,631.75,3,5,2124.58,Credit Card,Website,Delivered,5.0,Yes
+ORD100080,CUST1110,Aarav Singh,43,Male,Kolkata,West Bengal,Silver,2025-05-08,2025-05-12,Clothing,2536.25,3,20,7182.66,UPI,Website,Delivered,4.0,No
+ORD100081,CUST1290,Divya Verma,31,Female,Hyderabad,Telangana,Silver,2025-05-09,2025-05-11,Sports,6148.93,3,0,21767.21,Cash on Delivery,Mobile App,Delivered,4.0,No
+ORD100082,CUST1226,Rahul Khan,50,Male,Jaipur,Rajasthan,Silver,2025-05-10,2025-05-16,Beauty,1432.17,2,25,2534.94,Net Banking,Mobile App,Delivered,5.0,Yes
+ORD100083,CUST1250,Meera Reddy,32,Female,Jaipur,Rajasthan,Bronze,2025-05-10,,Electronics,3486.31,1,0,4113.85,UPI,Website,Processing,,No
+ORD100084,CUST1217,Aarav Jadhav,39,Male,Delhi,Delhi,Gold,2025-05-12,,Clothing,4645.18,1,10,4933.18,UPI,Website,Cancelled,,No
+ORD100085,CUST1273,Pooja Jadhav,27,Female,Delhi,Delhi,Gold,2025-05-12,,Home & Kitchen,2273.15,1,10,2414.09,Net Banking,Marketplace,Cancelled,,No
+ORD100086,CUST1063,Kavita Patil,57,Female,Jaipur,Rajasthan,Bronze,2025-05-12,2025-05-14,Electronics,41663.67,1,10,44246.82,UPI,Mobile App,Delivered,3.0,No
+ORD100087,CUST1261,Sneha Kulkarni,33,Female,Bengaluru,Karnataka,Silver,2025-05-13,2025-05-16,Clothing,1525.92,1,0,1800.59,Debit Card,Marketplace,Delivered,5.0,Yes
+ORD100088,CUST1241,Riya Nair,42,Female,Kolkata,West Bengal,Gold,2025-05-13,2025-05-14,Toys,1062.32,1,0,1253.54,Wallet,Mobile App,Delivered,3.0,No
+ORD100089,CUST1127,Vikram Shinde,22,Male,Hyderabad,Telangana,Bronze,2025-05-15,2025-05-18,Clothing,3918.14,1,10,4161.06,UPI,Marketplace,Delivered,4.0,No
+ORD100090,CUST1020,Divya Verma,49,Female,Ahmedabad,Gujarat,Bronze,2025-05-15,,Beauty,891.11,1,25,788.63,UPI,Mobile App,Shipped,,Yes
+ORD100091,CUST1278,Ananya Shinde,29,Female,Delhi,Delhi,Bronze,2025-05-16,2025-05-19,Books,404.79,2,20,764.24,UPI,Mobile App,Delivered,5.0,No
+ORD100092,CUST1190,Pooja Iyer,32,Female,Kolkata,West Bengal,Bronze,2025-05-17,2025-05-21,Home & Kitchen,8853.05,1,10,9401.94,UPI,Marketplace,Delivered,4.0,No
+ORD100093,CUST1030,Ananya Jadhav,57,Female,Mumbai,Maharashtra,Bronze,2025-05-17,2025-05-18,Beauty,1185.9,1,20,1119.49,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100094,CUST1296,Ananya Iyer,44,Female,Jaipur,Rajasthan,Bronze,2025-05-18,2025-05-21,Sports,3796.84,4,10,16128.98,UPI,Website,Delivered,4.0,No
+ORD100095,CUST1148,Rahul Sharma,53,Male,Jaipur,Rajasthan,Gold,2025-05-19,2025-05-25,Home & Kitchen,5007.74,4,0,23636.53,UPI,Mobile App,Delivered,5.0,No
+ORD100096,CUST1120,Sneha Singh,23,Female,Nagpur,Maharashtra,Gold,2025-05-20,2025-05-22,Sports,7527.59,2,5,16876.86,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100097,CUST1017,Rohan Iyer,53,Male,Mumbai,Maharashtra,Bronze,2025-05-21,2025-05-22,Clothing,1644.16,3,0,5820.33,Debit Card,Mobile App,Delivered,1.0,Yes
+ORD100098,CUST1290,Divya Verma,31,Female,Hyderabad,Telangana,Silver,2025-05-25,,Electronics,14052.06,2,10,29846.58,Cash on Delivery,Website,Processing,,No
+ORD100099,CUST1029,Priya Gupta,31,Female,Jaipur,Rajasthan,Gold,2025-05-26,2025-05-29,Beauty,447.96,2,5,1004.33,Credit Card,Mobile App,Delivered,1.0,No
+ORD100100,CUST1055,Divya Reddy,22,Female,Pune,Maharashtra,Gold,2025-05-27,2025-05-29,Toys,2548.62,1,0,3007.37,UPI,Marketplace,Delivered,4.0,No
+ORD100101,CUST1283,Aarav Mehta,23,Male,Jaipur,Rajasthan,Bronze,2025-05-28,2025-06-01,Books,450.98,4,25,1596.47,Net Banking,Website,Delivered,5.0,No
+ORD100102,CUST1261,Sneha Kulkarni,33,Female,Bengaluru,Karnataka,Silver,2025-05-29,,Sports,2476.7,3,15,7452.39,Net Banking,Social Media,Shipped,,No
+ORD100103,CUST1156,Arjun Khan,34,Male,Ahmedabad,Gujarat,Platinum,2025-05-30,2025-06-06,Electronics,5994.54,1,20,5658.85,UPI,Social Media,Delivered,5.0,Yes
+ORD100104,CUST1173,Riya Deshmukh,38,Female,Kolkata,West Bengal,Platinum,2025-05-31,2025-06-04,Electronics,18615.38,2,15,37342.45,UPI,Social Media,Delivered,5.0,No
+ORD100105,CUST1157,Pooja Joshi,24,Female,Ahmedabad,Gujarat,Bronze,2025-05-31,2025-06-07,Toys,524.87,1,10,557.41,UPI,Website,Delivered,1.0,Yes
+ORD100106,CUST1035,Sanjay Singh,34,Male,Mumbai,Maharashtra,Bronze,2025-06-06,,Clothing,412.45,1,25,365.02,Net Banking,Website,Returned,,No
+ORD100107,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2025-06-07,,Clothing,1348.86,1,0,1591.65,Credit Card,Website,Processing,,No
+ORD100108,CUST1263,Nikhil Singh,20,Male,Chennai,Tamil Nadu,Bronze,2025-06-07,,Toys,1715.04,4,0,8094.99,UPI,Website,Processing,,No
+ORD100109,CUST1025,Karan Singh,64,Male,Mumbai,Maharashtra,Bronze,2025-06-07,2025-06-09,Clothing,962.53,2,15,1930.84,UPI,Marketplace,Delivered,4.0,Yes
+ORD100110,CUST1289,Vikram Sharma,42,Male,Kolkata,West Bengal,Silver,2025-06-07,,Sports,1386.13,2,5,3107.7,Cash on Delivery,Marketplace,Returned,,Yes
+ORD100111,CUST1180,Ananya Joshi,65,Female,Jaipur,Rajasthan,Bronze,2025-06-08,2025-06-09,Electronics,27263.96,2,0,64342.95,UPI,Marketplace,Delivered,5.0,Yes
+ORD100112,CUST1163,Rahul Gupta,27,Male,Hyderabad,Telangana,Silver,2025-06-09,,Beauty,932.02,2,0,2199.57,Net Banking,Website,Cancelled,,No
+ORD100113,CUST1203,Nikhil Reddy,33,Male,Pune,Maharashtra,Gold,2025-06-09,2025-06-11,Electronics,11361.39,1,0,13406.44,Credit Card,Website,Delivered,4.0,No
+ORD100114,CUST1169,Meera Reddy,48,Female,Kolkata,West Bengal,Silver,2025-06-10,2025-06-15,Toys,1304.19,1,15,1308.1,UPI,Social Media,Delivered,4.0,Yes
+ORD100115,CUST1291,Amit Joshi,41,Male,Ahmedabad,Gujarat,Bronze,2025-06-11,,Beauty,2915.69,3,20,8257.23,UPI,Website,Shipped,,Yes
+ORD100116,CUST1262,Nikhil Shinde,20,Male,Mumbai,Maharashtra,Gold,2025-06-14,2025-06-20,Home & Kitchen,6443.59,1,0,7603.44,UPI,Website,Delivered,5.0,Yes
+ORD100117,CUST1248,Nikhil Jadhav,53,Male,Ahmedabad,Gujarat,Silver,2025-06-15,2025-06-20,Electronics,11321.22,1,0,13359.04,UPI,Marketplace,Delivered,3.0,No
+ORD100118,CUST1297,Pooja Singh,55,Female,Pune,Maharashtra,Silver,2025-06-15,2025-06-16,Home & Kitchen,1692.58,2,0,3994.49,UPI,Mobile App,Delivered,5.0,No
+ORD100119,CUST1216,Suresh Gupta,48,Male,Chennai,Tamil Nadu,Bronze,2025-06-16,2025-06-18,Beauty,1646.19,1,15,1651.13,Cash on Delivery,Website,Delivered,4.0,No
+ORD100120,CUST1292,Meera Gupta,19,Female,Delhi,Delhi,Gold,2025-06-16,2025-06-17,Electronics,1825.51,1,20,1723.28,Credit Card,Website,Delivered,3.0,No
+ORD100121,CUST1028,Suresh Singh,25,Male,Mumbai,Maharashtra,Silver,2025-06-18,2025-06-22,Sports,7834.87,1,0,9245.15,Cash on Delivery,Mobile App,Delivered,1.0,No
+ORD100122,CUST1197,Pooja Singh,49,Female,Pune,Maharashtra,Gold,2025-06-18,2025-06-21,Toys,1982.92,1,5,2222.85,Credit Card,Website,Delivered,4.0,Yes
+ORD100123,CUST1219,Karan Shinde,40,Male,Hyderabad,Telangana,Gold,2025-06-18,,Clothing,1450.35,1,10,1540.27,Credit Card,Mobile App,Cancelled,,No
+ORD100124,CUST1090,Nikhil Singh,29,Male,Kolkata,West Bengal,Silver,2025-06-18,2025-06-22,Clothing,1070.83,4,10,4548.89,Credit Card,Website,Delivered,4.0,Yes
+ORD100125,CUST1163,Rahul Gupta,27,Male,Hyderabad,Telangana,Silver,2025-06-20,2025-06-24,Clothing,4911.48,2,15,9852.43,UPI,Mobile App,Delivered,4.0,No
+ORD100126,CUST1046,Sanjay Khan,59,Male,Chennai,Tamil Nadu,Gold,2025-06-22,2025-06-25,Toys,1547.43,2,0,3651.93,UPI,Mobile App,Delivered,3.0,Yes
+ORD100127,CUST1270,Nikhil Mehta,61,Male,Delhi,Delhi,Bronze,2025-06-22,,Electronics,11069.71,3,5,37227.43,Cash on Delivery,Website,Shipped,,No
+ORD100128,CUST1173,Riya Deshmukh,38,Female,Kolkata,West Bengal,Platinum,2025-06-23,2025-06-24,Home & Kitchen,10673.75,1,15,10705.77,UPI,Website,Delivered,5.0,Yes
+ORD100129,CUST1090,Nikhil Singh,29,Male,Kolkata,West Bengal,Silver,2025-06-23,2025-06-29,Electronics,25410.79,4,15,101948.09,Net Banking,Marketplace,Delivered,5.0,No
+ORD100130,CUST1044,Meera Jadhav,60,Female,Nagpur,Maharashtra,Silver,2025-06-27,2025-07-01,Toys,2963.22,1,0,3496.6,UPI,Mobile App,Delivered,5.0,No
+ORD100131,CUST1200,Isha Jadhav,59,Female,Nagpur,Maharashtra,Bronze,2025-06-27,2025-07-02,Books,749.63,2,25,1326.85,Cash on Delivery,Marketplace,Delivered,4.0,Yes
+ORD100132,CUST1290,Divya Verma,31,Female,Hyderabad,Telangana,Silver,2025-06-28,2025-07-04,Sports,8486.13,1,0,10013.63,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100133,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2025-06-29,2025-07-04,Clothing,4681.27,1,10,4971.51,Cash on Delivery,Website,Delivered,4.0,No
+ORD100134,CUST1139,Rahul Singh,37,Male,Nagpur,Maharashtra,Bronze,2025-07-05,2025-07-08,Electronics,42599.02,1,15,42726.82,UPI,Mobile App,Delivered,4.0,No
+ORD100135,CUST1035,Sanjay Singh,34,Male,Mumbai,Maharashtra,Bronze,2025-07-05,,Clothing,551.51,1,0,650.78,Cash on Delivery,Social Media,Processing,,Yes
+ORD100136,CUST1133,Nikhil Shinde,56,Male,Ahmedabad,Gujarat,Platinum,2025-07-06,2025-07-11,Sports,4166.21,1,0,4916.13,Net Banking,Marketplace,Delivered,5.0,No
+ORD100137,CUST1289,Vikram Sharma,42,Male,Kolkata,West Bengal,Silver,2025-07-07,2025-07-09,Toys,2974.9,1,20,2808.31,UPI,Social Media,Delivered,4.0,No
+ORD100138,CUST1241,Riya Nair,42,Female,Kolkata,West Bengal,Gold,2025-07-10,2025-07-11,Clothing,4246.52,1,15,4259.26,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100139,CUST1116,Meera Deshmukh,52,Female,Kolkata,West Bengal,Silver,2025-07-10,2025-07-15,Electronics,38315.92,1,20,36170.23,UPI,Website,Delivered,4.0,No
+ORD100140,CUST1018,Sneha Gupta,56,Female,Bengaluru,Karnataka,Bronze,2025-07-11,2025-07-12,Home & Kitchen,4053.79,1,5,4544.3,Debit Card,Website,Delivered,3.0,Yes
+ORD100141,CUST1176,Amit Joshi,64,Male,Pune,Maharashtra,Silver,2025-07-11,2025-07-15,Electronics,16778.2,4,0,79193.1,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100142,CUST1086,Priya Iyer,61,Female,Ahmedabad,Gujarat,Bronze,2025-07-12,,Home & Kitchen,8032.16,2,20,15164.72,Credit Card,Mobile App,Returned,,Yes
+ORD100143,CUST1087,Nikhil Khan,29,Male,Mumbai,Maharashtra,Bronze,2025-07-13,2025-07-15,Toys,2691.34,1,10,2858.2,UPI,Mobile App,Delivered,4.0,No
+ORD100144,CUST1249,Aarav Joshi,22,Male,Kolkata,West Bengal,Gold,2025-07-13,2025-07-19,Electronics,13558.12,1,15,13598.79,UPI,Marketplace,Delivered,3.0,Yes
+ORD100145,CUST1007,Divya Singh,52,Female,Bengaluru,Karnataka,Bronze,2025-07-13,,Toys,2777.55,2,5,6227.27,Credit Card,Social Media,Cancelled,,Yes
+ORD100146,CUST1023,Meera Nair,49,Female,Pune,Maharashtra,Silver,2025-07-17,2025-07-20,Home & Kitchen,10000.32,2,20,18880.6,Credit Card,Social Media,Delivered,3.0,No
+ORD100147,CUST1159,Sneha Singh,35,Female,Nagpur,Maharashtra,Gold,2025-07-17,2025-07-21,Beauty,1688.6,1,15,1693.67,Cash on Delivery,Mobile App,Delivered,5.0,Yes
+ORD100148,CUST1047,Aarav Kulkarni,40,Male,Ahmedabad,Gujarat,Gold,2025-07-21,2025-07-27,Home & Kitchen,10296.4,3,10,32804.33,Wallet,Marketplace,Delivered,5.0,Yes
+ORD100149,CUST1160,Nikhil Nair,21,Male,Chennai,Tamil Nadu,Platinum,2025-07-22,2025-07-27,Clothing,1528.64,1,10,1623.42,Credit Card,Mobile App,Delivered,4.0,No
+ORD100150,CUST1044,Meera Jadhav,60,Female,Nagpur,Maharashtra,Silver,2025-07-22,2025-07-23,Home & Kitchen,3162.14,1,10,3358.19,Cash on Delivery,Mobile App,Delivered,5.0,No
+ORD100151,CUST1291,Amit Joshi,41,Male,Ahmedabad,Gujarat,Bronze,2025-07-23,,Sports,8091.61,4,5,36282.78,Net Banking,Marketplace,Shipped,,Yes
+ORD100152,CUST1263,Nikhil Singh,20,Male,Chennai,Tamil Nadu,Bronze,2025-07-27,2025-08-02,Electronics,7444.85,1,0,8784.92,UPI,Mobile App,Delivered,4.0,Yes
+ORD100153,CUST1020,Divya Verma,49,Female,Ahmedabad,Gujarat,Bronze,2025-07-29,,Toys,2675.71,1,10,2841.6,Net Banking,Website,Processing,,No
+ORD100154,CUST1240,Riya Khan,55,Female,Bengaluru,Karnataka,Bronze,2025-07-31,2025-08-01,Home & Kitchen,11648.2,1,10,12370.39,UPI,Social Media,Delivered,5.0,Yes
+ORD100155,CUST1226,Rahul Khan,50,Male,Jaipur,Rajasthan,Silver,2025-08-01,2025-08-02,Sports,8379.07,1,0,9887.3,UPI,Website,Delivered,5.0,Yes
+ORD100156,CUST1211,Isha Shinde,44,Female,Bengaluru,Karnataka,Silver,2025-08-03,,Beauty,3438.21,2,15,6897.05,UPI,Mobile App,Shipped,,No
+ORD100157,CUST1107,Suresh Shinde,29,Male,Hyderabad,Telangana,Bronze,2025-08-04,,Home & Kitchen,9885.33,1,5,11081.45,Debit Card,Marketplace,Processing,,Yes
+ORD100158,CUST1245,Pooja Joshi,19,Female,Jaipur,Rajasthan,Bronze,2025-08-05,2025-08-12,Beauty,731.45,2,5,1639.91,Net Banking,Marketplace,Delivered,4.0,No
+ORD100159,CUST1216,Suresh Gupta,48,Male,Chennai,Tamil Nadu,Bronze,2025-08-08,2025-08-12,Toys,2446.56,2,5,5485.19,Credit Card,Website,Delivered,3.0,Yes
+ORD100160,CUST1148,Rahul Sharma,53,Male,Jaipur,Rajasthan,Gold,2025-08-09,2025-08-16,Home & Kitchen,1932.14,2,15,3875.87,Cash on Delivery,Mobile App,Delivered,5.0,No
+ORD100161,CUST1115,Sneha Kulkarni,32,Female,Pune,Maharashtra,Bronze,2025-08-13,2025-08-20,Toys,780.82,2,20,1474.19,UPI,Mobile App,Delivered,3.0,Yes
+ORD100162,CUST1077,Pooja Joshi,55,Female,Kolkata,West Bengal,Silver,2025-08-16,,Clothing,2452.75,1,5,2749.53,Debit Card,Mobile App,Returned,,Yes
+ORD100163,CUST1286,Arjun Deshmukh,25,Male,Pune,Maharashtra,Bronze,2025-08-18,,Books,639.43,3,20,1810.87,UPI,Mobile App,Processing,,No
+ORD100164,CUST1078,Kavita Mehta,18,Female,Pune,Maharashtra,Silver,2025-08-24,2025-08-29,Home & Kitchen,3618.13,3,0,12808.18,Wallet,Website,Delivered,4.0,Yes
+ORD100165,CUST1073,Rahul Gupta,50,Male,Ahmedabad,Gujarat,Platinum,2025-08-25,2025-08-30,Toys,2995.13,4,0,14137.01,Credit Card,Mobile App,Delivered,4.0,Yes
+ORD100166,CUST1105,Priya Verma,50,Female,Ahmedabad,Gujarat,Bronze,2025-08-26,2025-09-01,Home & Kitchen,6395.41,2,10,13583.85,Cash on Delivery,Website,Delivered,5.0,Yes
+ORD100167,CUST1282,Rahul Patil,31,Male,Mumbai,Maharashtra,Bronze,2025-08-28,2025-09-03,Home & Kitchen,1476.11,1,0,1741.81,UPI,Marketplace,Delivered,5.0,Yes
+ORD100168,CUST1021,Nikhil Reddy,44,Male,Kolkata,West Bengal,Gold,2025-08-29,2025-08-30,Sports,6591.29,1,0,7777.72,Debit Card,Mobile App,Delivered,3.0,Yes
+ORD100169,CUST1056,Suresh Jadhav,28,Male,Ahmedabad,Gujarat,Gold,2025-08-30,2025-08-31,Electronics,19349.85,2,5,43382.36,UPI,Marketplace,Delivered,5.0,Yes
+ORD100170,CUST1007,Divya Singh,52,Female,Bengaluru,Karnataka,Bronze,2025-09-01,2025-09-05,Books,545.55,4,15,2188.75,Debit Card,Website,Delivered,5.0,Yes
+ORD100171,CUST1266,Suresh Jadhav,48,Male,Hyderabad,Telangana,Gold,2025-09-01,2025-09-05,Home & Kitchen,2323.25,2,25,4112.15,Cash on Delivery,Mobile App,Delivered,4.0,Yes
+ORD100172,CUST1132,Isha Iyer,38,Female,Mumbai,Maharashtra,Silver,2025-09-02,2025-09-08,Sports,634.33,1,15,636.23,UPI,Website,Delivered,4.0,No
+ORD100173,CUST1057,Riya Jadhav,44,Female,Kolkata,West Bengal,Silver,2025-09-08,2025-09-13,Toys,2322.02,2,0,5479.97,Debit Card,Social Media,Delivered,5.0,No
+ORD100174,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2025-09-09,,Sports,7304.91,4,15,29307.3,Debit Card,Marketplace,Shipped,,Yes
+ORD100175,CUST1166,Sneha Singh,32,Female,Kolkata,West Bengal,Bronze,2025-09-10,2025-09-12,Home & Kitchen,5314.54,2,0,12542.31,Credit Card,Mobile App,Delivered,2.0,Yes
+ORD100176,CUST1172,Rohan Patil,39,Male,Nagpur,Maharashtra,Silver,2025-09-12,,Sports,6338.22,2,25,11218.65,Net Banking,Marketplace,Cancelled,,No
+ORD100177,CUST1258,Sanjay Nair,30,Male,Hyderabad,Telangana,Silver,2025-09-13,2025-09-17,Beauty,3477.23,1,0,4103.13,Debit Card,Marketplace,Delivered,5.0,No
+ORD100178,CUST1031,Priya Kulkarni,53,Female,Mumbai,Maharashtra,Bronze,2025-09-13,2025-09-19,Sports,4678.69,2,0,11041.71,Debit Card,Website,Delivered,4.0,No
+ORD100179,CUST1077,Pooja Joshi,55,Female,Kolkata,West Bengal,Silver,2025-09-16,2025-09-21,Clothing,3001.14,1,5,3364.28,Credit Card,Marketplace,Delivered,3.0,Yes
+ORD100180,CUST1059,Vikram Nair,56,Male,Ahmedabad,Gujarat,Silver,2025-09-16,,Toys,1948.59,2,15,3908.87,UPI,Social Media,Returned,,No
+ORD100181,CUST1034,Sanjay Patil,48,Male,Ahmedabad,Gujarat,Gold,2025-09-17,,Home & Kitchen,8405.43,1,15,8430.65,UPI,Marketplace,Processing,,Yes
+ORD100182,CUST1195,Arjun Nair,46,Male,Chennai,Tamil Nadu,Silver,2025-09-18,2025-09-20,Home & Kitchen,7271.54,5,0,42902.09,UPI,Mobile App,Delivered,4.0,Yes
+ORD100183,CUST1018,Sneha Gupta,56,Female,Bengaluru,Karnataka,Bronze,2025-09-19,2025-09-22,Clothing,2907.94,3,5,9779.4,Wallet,Mobile App,Delivered,5.0,No
+ORD100184,CUST1125,Sanjay Shinde,27,Male,Jaipur,Rajasthan,Bronze,2025-09-22,2025-09-24,Home & Kitchen,4261.52,1,25,3771.45,Debit Card,Website,Delivered,3.0,No
+ORD100185,CUST1012,Divya Kulkarni,40,Female,Kolkata,West Bengal,Platinum,2025-09-22,,Clothing,2764.62,1,0,3262.25,Debit Card,Mobile App,Processing,,No
+ORD100186,CUST1200,Isha Jadhav,59,Female,Nagpur,Maharashtra,Bronze,2025-09-25,,Electronics,22938.44,2,10,48721.25,Net Banking,Website,Shipped,,Yes
+ORD100187,CUST1062,Kavita Patil,39,Female,Nagpur,Maharashtra,Bronze,2025-09-28,2025-10-04,Clothing,3854.64,3,5,12963.15,Credit Card,Mobile App,Delivered,3.0,Yes
+ORD100188,CUST1009,Aarav Deshmukh,64,Male,Chennai,Tamil Nadu,Bronze,2025-09-30,,Clothing,3463.84,1,0,4087.33,Credit Card,Mobile App,Cancelled,,Yes
+ORD100189,CUST1187,Rohan Kulkarni,33,Male,Bengaluru,Karnataka,Gold,2025-10-02,,Electronics,24513.21,1,0,28925.59,UPI,Marketplace,Cancelled,,Yes
+ORD100190,CUST1113,Divya Verma,58,Female,Chennai,Tamil Nadu,Platinum,2025-10-02,2025-10-05,Home & Kitchen,9191.82,1,0,10846.35,Credit Card,Marketplace,Delivered,1.0,Yes
+ORD100191,CUST1293,Rohan Nair,33,Male,Nagpur,Maharashtra,Platinum,2025-10-04,2025-10-05,Beauty,2501.03,3,20,7082.92,Debit Card,Website,Delivered,4.0,Yes
+ORD100192,CUST1086,Priya Iyer,61,Female,Ahmedabad,Gujarat,Bronze,2025-10-04,2025-10-10,Clothing,3931.24,3,20,11133.27,Credit Card,Mobile App,Delivered,3.0,Yes
+ORD100193,CUST1292,Meera Gupta,19,Female,Delhi,Delhi,Gold,2025-10-04,2025-10-11,Beauty,2742.3,1,0,3235.91,UPI,Mobile App,Delivered,5.0,No
+ORD100194,CUST1260,Aarav Patil,55,Male,Delhi,Delhi,Bronze,2025-10-07,2025-10-13,Home & Kitchen,6816.12,2,0,16086.04,Net Banking,Marketplace,Delivered,3.0,Yes
+ORD100195,CUST1160,Nikhil Nair,21,Male,Chennai,Tamil Nadu,Platinum,2025-10-09,2025-10-13,Electronics,11348.29,2,20,21425.57,Credit Card,Website,Delivered,3.0,Yes
+ORD100196,CUST1085,Amit Khan,20,Male,Delhi,Delhi,Platinum,2025-10-09,2025-10-13,Electronics,24349.82,1,0,28732.79,UPI,Website,Delivered,5.0,No
+ORD100197,CUST1169,Meera Reddy,48,Female,Kolkata,West Bengal,Silver,2025-10-10,,Clothing,2836.28,1,15,2844.79,UPI,Mobile App,Cancelled,,No
+ORD100198,CUST1281,Nikhil Reddy,18,Male,Delhi,Delhi,Bronze,2025-10-10,2025-10-11,Electronics,35731.94,1,15,35839.14,UPI,Mobile App,Delivered,5.0,No
+ORD100199,CUST1059,Vikram Nair,56,Male,Ahmedabad,Gujarat,Silver,2025-10-10,,Beauty,1569.01,1,25,1388.57,Cash on Delivery,Mobile App,Shipped,,No
+ORD100200,CUST1211,Isha Shinde,44,Female,Bengaluru,Karnataka,Silver,2025-10-10,2025-10-11,Electronics,43079.93,3,0,152502.95,UPI,Website,Delivered,5.0,Yes
+ORD100201,CUST1148,Rahul Sharma,53,Male,Jaipur,Rajasthan,Gold,2025-10-13,,Books,435.98,1,10,463.01,Debit Card,Website,Shipped,,Yes
+ORD100202,CUST1111,Rohan Singh,34,Male,Pune,Maharashtra,Silver,2025-10-13,2025-10-18,Beauty,931.74,1,15,934.54,UPI,Website,Delivered,3.0,No
+ORD100203,CUST1128,Vikram Sharma,50,Male,Delhi,Delhi,Gold,2025-10-15,2025-10-19,Sports,1908.9,1,15,1914.63,UPI,Marketplace,Delivered,4.0,No
+ORD100204,CUST1012,Divya Kulkarni,40,Female,Kolkata,West Bengal,Platinum,2025-10-16,2025-10-19,Electronics,31042.82,1,10,32967.47,Debit Card,Marketplace,Delivered,4.0,Yes
+ORD100205,CUST1273,Pooja Jadhav,27,Female,Delhi,Delhi,Gold,2025-10-17,,Home & Kitchen,8300.98,1,0,9795.16,UPI,Mobile App,Processing,,No
+ORD100206,CUST1219,Karan Shinde,40,Male,Hyderabad,Telangana,Gold,2025-10-22,,Electronics,30825.66,2,25,54561.42,Credit Card,Website,Returned,,No
+ORD100207,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2025-10-23,2025-10-30,Clothing,2330.92,3,15,7013.74,Credit Card,Mobile App,Delivered,4.0,No
+ORD100208,CUST1240,Riya Khan,55,Female,Bengaluru,Karnataka,Bronze,2025-10-23,,Clothing,4436.39,1,10,4711.45,Debit Card,Mobile App,Returned,,Yes
+ORD100209,CUST1258,Sanjay Nair,30,Male,Hyderabad,Telangana,Silver,2025-10-24,2025-10-26,Electronics,2999.49,1,15,3008.49,UPI,Marketplace,Delivered,5.0,No
+ORD100210,CUST1104,Neha Khan,47,Female,Pune,Maharashtra,Silver,2025-10-24,2025-10-29,Electronics,17518.11,1,10,18604.23,Credit Card,Mobile App,Delivered,4.0,No
+ORD100211,CUST1185,Sneha Joshi,29,Female,Hyderabad,Telangana,Gold,2025-10-25,,Home & Kitchen,3369.95,1,25,2982.41,Credit Card,Mobile App,Returned,,No
+ORD100212,CUST1107,Suresh Shinde,29,Male,Hyderabad,Telangana,Bronze,2025-10-27,,Beauty,1882.12,2,5,4219.71,Net Banking,Website,Processing,,Yes
+ORD100213,CUST1207,Pooja Shinde,59,Female,Jaipur,Rajasthan,Bronze,2025-10-28,,Home & Kitchen,8201.53,2,5,18387.83,Cash on Delivery,Mobile App,Processing,,No
+ORD100214,CUST1255,Divya Kulkarni,21,Female,Delhi,Delhi,Bronze,2025-10-30,2025-11-04,Home & Kitchen,4456.79,2,20,8414.42,UPI,Website,Delivered,4.0,No
+ORD100215,CUST1049,Aarav Patil,64,Male,Mumbai,Maharashtra,Bronze,2025-10-30,,Sports,8923.5,1,10,9476.76,Credit Card,Marketplace,Shipped,,Yes
+ORD100216,CUST1185,Sneha Joshi,29,Female,Hyderabad,Telangana,Gold,2025-10-31,2025-11-05,Clothing,945.03,1,25,836.35,Debit Card,Website,Delivered,4.0,Yes
+ORD100217,CUST1009,Aarav Deshmukh,64,Male,Chennai,Tamil Nadu,Bronze,2025-11-01,2025-11-02,Electronics,15405.45,4,0,72713.72,UPI,Mobile App,Delivered,5.0,Yes
+ORD100218,CUST1040,Suresh Deshmukh,42,Male,Bengaluru,Karnataka,Bronze,2025-11-01,2025-11-03,Toys,373.65,4,10,1587.27,Credit Card,Mobile App,Delivered,4.0,Yes
+ORD100219,CUST1094,Rahul Sharma,63,Male,Kolkata,West Bengal,Platinum,2025-11-01,2025-11-04,Clothing,1956.21,2,10,4154.99,UPI,Mobile App,Delivered,3.0,Yes
+ORD100220,CUST1140,Aarav Shinde,43,Male,Kolkata,West Bengal,Bronze,2025-11-02,2025-11-05,Beauty,2936.2,2,10,6236.49,UPI,Mobile App,Delivered,4.0,Yes
+ORD100221,CUST1145,Aarav Iyer,65,Male,Nagpur,Maharashtra,Bronze,2025-11-03,2025-11-06,Electronics,33429.72,1,15,33530.01,UPI,Marketplace,Delivered,3.0,Yes
+ORD100222,CUST1115,Sneha Kulkarni,32,Female,Pune,Maharashtra,Bronze,2025-11-04,,Clothing,779.17,1,0,919.42,UPI,Mobile App,Shipped,,Yes
+ORD100223,CUST1168,Rohan Deshmukh,64,Male,Hyderabad,Telangana,Bronze,2025-11-04,2025-11-09,Sports,6828.93,1,0,8058.14,UPI,Mobile App,Delivered,3.0,Yes
+ORD100224,CUST1276,Karan Verma,41,Male,Delhi,Delhi,Silver,2025-11-05,,Clothing,3077.2,2,15,6172.86,UPI,Mobile App,Processing,,Yes
+ORD100225,CUST1023,Meera Nair,49,Female,Pune,Maharashtra,Silver,2025-11-05,2025-11-10,Clothing,3384.36,3,15,10183.54,Net Banking,Marketplace,Delivered,4.0,No
+ORD100226,CUST1170,Amit Joshi,60,Male,Kolkata,West Bengal,Gold,2025-11-10,,Electronics,11997.17,4,0,56626.64,Wallet,Mobile App,Cancelled,,Yes
+ORD100227,CUST1060,Ananya Verma,30,Female,Nagpur,Maharashtra,Silver,2025-11-12,2025-11-19,Beauty,3089.94,2,0,7292.26,UPI,Mobile App,Delivered,5.0,Yes
+ORD100228,CUST1198,Rahul Mehta,19,Male,Delhi,Delhi,Gold,2025-11-14,2025-11-18,Electronics,15611.65,2,0,36843.49,Cash on Delivery,Website,Delivered,4.0,No
+ORD100229,CUST1102,Suresh Jadhav,51,Male,Ahmedabad,Gujarat,Bronze,2025-11-16,2025-11-17,Clothing,2733.07,1,20,2580.02,UPI,Social Media,Delivered,2.0,No
+ORD100230,CUST1245,Pooja Joshi,19,Female,Jaipur,Rajasthan,Bronze,2025-11-18,,Toys,1339.18,1,20,1264.19,Credit Card,Website,Processing,,No
+ORD100231,CUST1204,Suresh Reddy,26,Male,Jaipur,Rajasthan,Bronze,2025-11-19,2025-11-23,Toys,2597.54,1,0,3065.1,UPI,Mobile App,Delivered,2.0,No
+ORD100232,CUST1046,Sanjay Khan,59,Male,Chennai,Tamil Nadu,Gold,2025-11-21,2025-11-23,Electronics,20335.42,3,10,64788.65,UPI,Mobile App,Delivered,4.0,No
+ORD100233,CUST1035,Sanjay Singh,34,Male,Mumbai,Maharashtra,Bronze,2025-11-24,2025-11-28,Beauty,2322.45,1,5,2603.47,Net Banking,Website,Delivered,5.0,Yes
+ORD100234,CUST1103,Pooja Patil,60,Female,Delhi,Delhi,Bronze,2025-11-24,,Sports,2186.26,1,10,2321.81,Cash on Delivery,Mobile App,Processing,,Yes
+ORD100235,CUST1045,Riya Jadhav,65,Female,Hyderabad,Telangana,Bronze,2025-11-25,2025-11-26,Clothing,1573.57,1,10,1671.13,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100236,CUST1126,Sanjay Kulkarni,50,Male,Hyderabad,Telangana,Platinum,2025-11-25,,Clothing,1094.57,1,5,1227.01,Debit Card,Social Media,Returned,,No
+ORD100237,CUST1031,Priya Kulkarni,53,Female,Mumbai,Maharashtra,Bronze,2025-11-27,,Home & Kitchen,4964.14,2,0,11715.37,Cash on Delivery,Mobile App,Returned,,Yes
+ORD100238,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2025-11-27,2025-11-29,Books,217.81,1,0,257.02,Credit Card,Website,Delivered,4.0,No
+ORD100239,CUST1040,Suresh Deshmukh,42,Male,Bengaluru,Karnataka,Bronze,2025-11-29,,Books,623.46,1,10,662.11,UPI,Marketplace,Cancelled,,Yes
+ORD100240,CUST1017,Rohan Iyer,53,Male,Mumbai,Maharashtra,Bronze,2025-12-01,2025-12-04,Beauty,2319.65,2,0,5474.37,Credit Card,Mobile App,Delivered,4.0,No
+ORD100241,CUST1223,Sneha Singh,50,Female,Kolkata,West Bengal,Bronze,2025-12-01,2025-12-05,Books,653.55,3,25,1735.18,Credit Card,Website,Delivered,4.0,Yes
+ORD100242,CUST1030,Ananya Jadhav,57,Female,Mumbai,Maharashtra,Bronze,2025-12-01,2025-12-05,Beauty,675.72,2,0,1594.7,Credit Card,Mobile App,Delivered,4.0,No
+ORD100243,CUST1129,Divya Shinde,34,Female,Pune,Maharashtra,Silver,2025-12-02,,Electronics,39485.94,4,0,186373.64,UPI,Website,Processing,,No
+ORD100244,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2025-12-03,,Electronics,43242.44,1,0,51026.08,UPI,Mobile App,Processing,,Yes
+ORD100245,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2025-12-07,2025-12-08,Electronics,42262.23,1,20,39895.55,Debit Card,Mobile App,Delivered,3.0,No
+ORD100246,CUST1031,Priya Kulkarni,53,Female,Mumbai,Maharashtra,Bronze,2025-12-09,2025-12-11,Home & Kitchen,7366.15,1,25,6519.04,Cash on Delivery,Social Media,Delivered,3.0,Yes
+ORD100247,CUST1071,Amit Gupta,23,Male,Delhi,Delhi,Bronze,2025-12-11,2025-12-17,Electronics,42766.12,1,0,50464.02,Debit Card,Mobile App,Delivered,4.0,No
+ORD100248,CUST1255,Divya Kulkarni,21,Female,Delhi,Delhi,Bronze,2025-12-13,2025-12-18,Toys,1655.65,1,5,1855.98,Credit Card,Marketplace,Delivered,5.0,No
+ORD100249,CUST1156,Arjun Khan,34,Male,Ahmedabad,Gujarat,Platinum,2025-12-13,2025-12-17,Sports,8264.19,1,0,9751.74,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100250,CUST1193,Divya Gupta,53,Female,Delhi,Delhi,Bronze,2025-12-15,2025-12-19,Clothing,1374.01,1,15,1378.13,Credit Card,Mobile App,Delivered,4.0,No
+ORD100251,CUST1200,Isha Jadhav,59,Female,Nagpur,Maharashtra,Bronze,2025-12-15,2025-12-19,Clothing,4106.76,2,5,9207.36,Net Banking,Mobile App,Delivered,4.0,No
+ORD100252,CUST1184,Riya Sharma,36,Female,Delhi,Delhi,Platinum,2025-12-19,2025-12-25,Clothing,3829.98,1,0,4519.38,Credit Card,Marketplace,Delivered,2.0,Yes
+ORD100253,CUST1065,Kavita Joshi,19,Female,Bengaluru,Karnataka,Silver,2025-12-19,2025-12-23,Electronics,30825.28,1,25,27280.37,UPI,Mobile App,Delivered,5.0,No
+ORD100254,CUST1199,Sanjay Reddy,32,Male,Jaipur,Rajasthan,Bronze,2025-12-20,2025-12-25,Electronics,31254.0,1,10,33191.75,Wallet,Marketplace,Delivered,3.0,Yes
+ORD100255,CUST1154,Arjun Patil,28,Male,Pune,Maharashtra,Bronze,2025-12-20,2025-12-25,Beauty,2146.31,1,10,2279.38,Debit Card,Website,Delivered,4.0,Yes
+ORD100256,CUST1255,Divya Kulkarni,21,Female,Delhi,Delhi,Bronze,2025-12-21,,Clothing,3520.23,1,10,3738.48,UPI,Mobile App,Shipped,,Yes
+ORD100257,CUST1001,Suresh Deshmukh,40,Male,Nagpur,Maharashtra,Bronze,2025-12-22,2025-12-28,Toys,2057.67,1,15,2063.84,UPI,Website,Delivered,5.0,Yes
+ORD100258,CUST1267,Amit Sharma,36,Male,Bengaluru,Karnataka,Silver,2025-12-22,2025-12-23,Home & Kitchen,8291.27,2,10,17610.66,Debit Card,Mobile App,Delivered,4.0,Yes
+ORD100259,CUST1142,Isha Jadhav,23,Female,Bengaluru,Karnataka,Silver,2025-12-25,2025-12-31,Electronics,24660.07,1,15,24734.05,Debit Card,Marketplace,Delivered,5.0,No
+ORD100260,CUST1154,Arjun Patil,28,Male,Pune,Maharashtra,Bronze,2025-12-26,2025-12-28,Sports,4022.63,1,10,4272.03,Debit Card,Mobile App,Delivered,4.0,Yes
+ORD100261,CUST1284,Riya Verma,37,Female,Kolkata,West Bengal,Bronze,2025-12-30,2026-01-03,Clothing,4946.86,1,0,5837.29,Debit Card,Website,Delivered,5.0,No
+ORD100262,CUST1051,Rohan Deshmukh,37,Male,Ahmedabad,Gujarat,Bronze,2025-12-30,2026-01-03,Home & Kitchen,6133.62,1,20,5790.14,Debit Card,Website,Delivered,5.0,No
+ORD100263,CUST1170,Amit Joshi,60,Male,Kolkata,West Bengal,Gold,2026-01-02,2026-01-09,Electronics,11177.98,1,0,13190.02,Net Banking,Mobile App,Delivered,2.0,No
+ORD100264,CUST1289,Vikram Sharma,42,Male,Kolkata,West Bengal,Silver,2026-01-02,2026-01-04,Toys,316.63,1,25,280.22,UPI,Website,Delivered,3.0,Yes
+ORD100265,CUST1061,Nikhil Patil,62,Male,Nagpur,Maharashtra,Silver,2026-01-04,2026-01-07,Clothing,530.14,1,5,594.29,UPI,Mobile App,Delivered,4.0,No
+ORD100266,CUST1133,Nikhil Shinde,56,Male,Ahmedabad,Gujarat,Platinum,2026-01-05,2026-01-09,Toys,1811.48,1,20,1710.04,Net Banking,Website,Delivered,3.0,Yes
+ORD100267,CUST1114,Nikhil Sharma,61,Male,Mumbai,Maharashtra,Bronze,2026-01-06,2026-01-12,Clothing,972.29,5,0,5736.51,UPI,Website,Delivered,3.0,No
+ORD100268,CUST1233,Riya Singh,44,Female,Ahmedabad,Gujarat,Gold,2026-01-07,2026-01-12,Sports,7465.33,5,5,41843.17,UPI,Website,Delivered,5.0,No
+ORD100269,CUST1207,Pooja Shinde,59,Female,Jaipur,Rajasthan,Bronze,2026-01-08,2026-01-10,Home & Kitchen,782.66,1,20,738.83,Debit Card,Mobile App,Delivered,5.0,No
+ORD100270,CUST1136,Ananya Patil,48,Female,Pune,Maharashtra,Bronze,2026-01-12,2026-01-19,Books,890.02,2,25,1575.34,Credit Card,Website,Delivered,5.0,No
+ORD100271,CUST1291,Amit Joshi,41,Male,Ahmedabad,Gujarat,Bronze,2026-01-13,2026-01-17,Home & Kitchen,10136.15,5,0,59803.28,Wallet,Mobile App,Delivered,5.0,No
+ORD100272,CUST1212,Nikhil Sharma,30,Male,Ahmedabad,Gujarat,Silver,2026-01-13,2026-01-14,Electronics,34886.57,3,0,123498.46,Debit Card,Website,Delivered,3.0,No
+ORD100273,CUST1247,Arjun Patil,64,Male,Delhi,Delhi,Gold,2026-01-14,2026-01-17,Clothing,2790.87,4,5,12514.26,Cash on Delivery,Website,Delivered,2.0,No
+ORD100274,CUST1131,Ananya Jadhav,52,Female,Ahmedabad,Gujarat,Gold,2026-01-15,2026-01-22,Books,259.91,1,0,306.69,Credit Card,Social Media,Delivered,3.0,Yes
+ORD100275,CUST1129,Divya Shinde,34,Female,Pune,Maharashtra,Silver,2026-01-21,2026-01-23,Toys,1609.21,2,15,3228.08,Cash on Delivery,Website,Delivered,4.0,No
+ORD100276,CUST1001,Suresh Deshmukh,40,Male,Nagpur,Maharashtra,Bronze,2026-01-22,2026-01-26,Sports,1909.86,1,5,2140.95,Wallet,Website,Delivered,5.0,Yes
+ORD100277,CUST1178,Meera Singh,42,Female,Jaipur,Rajasthan,Silver,2026-01-25,,Clothing,3807.75,3,15,11457.52,Credit Card,Marketplace,Cancelled,,Yes
+ORD100278,CUST1151,Sneha Verma,36,Female,Mumbai,Maharashtra,Bronze,2026-01-29,2026-02-04,Books,204.34,1,0,241.12,UPI,Mobile App,Delivered,4.0,No
+ORD100279,CUST1277,Neha Nair,36,Female,Pune,Maharashtra,Bronze,2026-01-30,,Beauty,453.24,2,5,1016.16,Credit Card,Mobile App,Shipped,,No
+ORD100280,CUST1107,Suresh Shinde,29,Male,Hyderabad,Telangana,Bronze,2026-01-31,,Books,287.86,2,25,509.51,UPI,Website,Returned,,Yes
+ORD100281,CUST1139,Rahul Singh,37,Male,Nagpur,Maharashtra,Bronze,2026-02-02,,Electronics,44432.09,2,10,94373.76,Debit Card,Marketplace,Processing,,No
+ORD100282,CUST1041,Riya Khan,55,Female,Nagpur,Maharashtra,Gold,2026-02-04,2026-02-06,Electronics,31597.0,2,25,55926.69,UPI,Marketplace,Delivered,5.0,No
+ORD100283,CUST1134,Meera Sharma,43,Female,Bengaluru,Karnataka,Silver,2026-02-05,,Clothing,1396.51,1,10,1483.09,UPI,Website,Cancelled,,No
+ORD100284,CUST1040,Suresh Deshmukh,42,Male,Bengaluru,Karnataka,Bronze,2026-02-10,2026-02-11,Books,636.45,1,15,638.36,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100285,CUST1100,Priya Gupta,54,Female,Delhi,Delhi,Bronze,2026-02-11,2026-02-15,Sports,2529.68,2,5,5671.54,UPI,Website,Delivered,4.0,No
+ORD100286,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2026-02-12,2026-02-14,Beauty,2140.88,3,20,6062.97,Net Banking,Marketplace,Delivered,4.0,Yes
+ORD100287,CUST1231,Rohan Iyer,26,Male,Jaipur,Rajasthan,Silver,2026-02-12,,Clothing,3027.58,1,15,3036.66,Credit Card,Website,Returned,,Yes
+ORD100288,CUST1232,Kavita Mehta,26,Female,Chennai,Tamil Nadu,Bronze,2026-02-17,2026-02-20,Clothing,2940.36,2,15,5898.36,UPI,Social Media,Delivered,4.0,No
+ORD100289,CUST1058,Rahul Reddy,43,Male,Jaipur,Rajasthan,Silver,2026-02-20,2026-02-26,Home & Kitchen,10088.7,2,15,20237.93,UPI,Social Media,Delivered,4.0,Yes
+ORD100290,CUST1124,Nikhil Singh,59,Male,Hyderabad,Telangana,Silver,2026-02-23,2026-03-01,Electronics,17512.06,1,0,20664.23,Cash on Delivery,Mobile App,Delivered,5.0,Yes
+ORD100291,CUST1042,Ananya Shinde,64,Female,Mumbai,Maharashtra,Bronze,2026-02-23,,Clothing,3412.98,2,20,6443.71,UPI,Website,Cancelled,,Yes
+ORD100292,CUST1137,Amit Reddy,32,Male,Chennai,Tamil Nadu,Silver,2026-02-24,2026-03-02,Toys,318.86,2,10,677.26,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100293,CUST1296,Ananya Iyer,44,Female,Jaipur,Rajasthan,Bronze,2026-02-25,2026-03-03,Clothing,4149.21,1,5,4651.26,Debit Card,Website,Delivered,5.0,No
+ORD100294,CUST1258,Sanjay Nair,30,Male,Hyderabad,Telangana,Silver,2026-02-26,2026-03-04,Clothing,4882.7,1,5,5473.51,UPI,Website,Delivered,3.0,No
+ORD100295,CUST1289,Vikram Sharma,42,Male,Kolkata,West Bengal,Silver,2026-03-01,2026-03-03,Clothing,2959.84,1,10,3143.35,UPI,Website,Delivered,3.0,Yes
+ORD100296,CUST1237,Meera Deshmukh,49,Female,Mumbai,Maharashtra,Silver,2026-03-02,2026-03-03,Sports,6909.77,2,15,13861.0,UPI,Website,Delivered,1.0,Yes
+ORD100297,CUST1267,Amit Sharma,36,Male,Bengaluru,Karnataka,Silver,2026-03-04,2026-03-06,Beauty,738.58,1,10,784.37,Cash on Delivery,Mobile App,Delivered,2.0,No
+ORD100298,CUST1276,Karan Verma,41,Male,Delhi,Delhi,Silver,2026-03-06,2026-03-13,Sports,1875.89,1,15,1881.52,UPI,Mobile App,Delivered,3.0,No
+ORD100299,CUST1277,Neha Nair,36,Female,Pune,Maharashtra,Bronze,2026-03-06,2026-03-10,Electronics,22026.81,5,5,123460.27,UPI,Mobile App,Delivered,4.0,Yes
+ORD100300,CUST1288,Neha Deshmukh,23,Female,Bengaluru,Karnataka,Bronze,2026-03-07,2026-03-10,Beauty,2789.54,2,25,4937.49,UPI,Mobile App,Delivered,5.0,No
+ORD100301,CUST1047,Aarav Kulkarni,40,Male,Ahmedabad,Gujarat,Gold,2026-03-08,2026-03-12,Home & Kitchen,1973.19,2,20,3725.38,Credit Card,Website,Delivered,4.0,No
+ORD100302,CUST1165,Rahul Iyer,18,Male,Delhi,Delhi,Platinum,2026-03-09,,Toys,2423.17,4,0,11437.36,Wallet,Website,Shipped,,Yes
+ORD100303,CUST1144,Aarav Gupta,26,Male,Pune,Maharashtra,Bronze,2026-03-10,2026-03-13,Electronics,28047.61,1,10,29786.56,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100304,CUST1094,Rahul Sharma,63,Male,Kolkata,West Bengal,Platinum,2026-03-11,2026-03-15,Clothing,1522.95,2,10,3234.75,UPI,Marketplace,Delivered,5.0,Yes
+ORD100305,CUST1185,Sneha Joshi,29,Female,Hyderabad,Telangana,Gold,2026-03-11,2026-03-16,Beauty,2930.55,1,10,3112.24,UPI,Marketplace,Delivered,3.0,No
+ORD100306,CUST1254,Sanjay Sharma,45,Male,Chennai,Tamil Nadu,Silver,2026-03-13,,Home & Kitchen,7487.1,5,5,41965.2,Debit Card,Mobile App,Returned,,No
+ORD100307,CUST1111,Rohan Singh,34,Male,Pune,Maharashtra,Silver,2026-03-14,,Books,604.65,1,25,535.12,Cash on Delivery,Website,Returned,,No
+ORD100308,CUST1097,Karan Gupta,50,Male,Kolkata,West Bengal,Bronze,2026-03-15,2026-03-17,Home & Kitchen,7553.02,4,5,33867.74,UPI,Website,Delivered,3.0,No
+ORD100309,CUST1297,Pooja Singh,55,Female,Pune,Maharashtra,Silver,2026-03-16,2026-03-17,Sports,8108.9,1,0,9568.5,UPI,Website,Delivered,5.0,No
+ORD100310,CUST1237,Meera Deshmukh,49,Female,Mumbai,Maharashtra,Silver,2026-03-17,2026-03-19,Clothing,2756.53,1,10,2927.43,UPI,Marketplace,Delivered,4.0,Yes
+ORD100311,CUST1151,Sneha Verma,36,Female,Mumbai,Maharashtra,Bronze,2026-03-17,2026-03-24,Beauty,1097.75,1,0,1295.34,Debit Card,Website,Delivered,5.0,Yes
+ORD100312,CUST1122,Aarav Sharma,44,Male,Jaipur,Rajasthan,Platinum,2026-03-17,2026-03-18,Electronics,21671.81,1,10,23015.46,Debit Card,Mobile App,Delivered,1.0,No
+ORD100313,CUST1061,Nikhil Patil,62,Male,Nagpur,Maharashtra,Silver,2026-03-18,2026-03-22,Electronics,17824.6,5,10,94648.63,Wallet,Website,Delivered,4.0,Yes
+ORD100314,CUST1202,Ananya Verma,32,Female,Chennai,Tamil Nadu,Gold,2026-03-19,2026-03-23,Clothing,2288.03,2,10,4859.78,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100315,CUST1237,Meera Deshmukh,49,Female,Mumbai,Maharashtra,Silver,2026-03-22,2026-03-29,Electronics,18040.25,1,5,20223.12,Cash on Delivery,Social Media,Delivered,3.0,No
+ORD100316,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2026-03-23,,Clothing,1389.6,1,15,1393.77,Credit Card,Mobile App,Shipped,,No
+ORD100317,CUST1079,Ananya Iyer,59,Female,Chennai,Tamil Nadu,Bronze,2026-03-23,,Sports,4214.41,4,10,17902.81,UPI,Mobile App,Shipped,,Yes
+ORD100318,CUST1292,Meera Gupta,19,Female,Delhi,Delhi,Gold,2026-03-24,2026-03-26,Clothing,1547.92,1,0,1826.55,Credit Card,Website,Delivered,4.0,No
+ORD100319,CUST1160,Nikhil Nair,21,Male,Chennai,Tamil Nadu,Platinum,2026-03-26,2026-03-29,Clothing,2969.9,1,5,3329.26,UPI,Marketplace,Delivered,1.0,No
+ORD100320,CUST1170,Amit Joshi,60,Male,Kolkata,West Bengal,Gold,2026-03-26,2026-03-31,Electronics,37155.13,2,0,87686.11,Credit Card,Website,Delivered,4.0,No
+ORD100321,CUST1015,Suresh Gupta,23,Male,Jaipur,Rajasthan,Platinum,2026-03-27,2026-03-30,Home & Kitchen,1120.34,1,0,1322.0,Net Banking,Marketplace,Delivered,4.0,No
+ORD100322,CUST1108,Aarav Patil,37,Male,Nagpur,Maharashtra,Gold,2026-03-30,2026-03-31,Sports,5477.63,2,15,10988.13,UPI,Marketplace,Delivered,2.0,No
+ORD100323,CUST1115,Sneha Kulkarni,32,Female,Pune,Maharashtra,Bronze,2026-04-02,2026-04-05,Toys,1968.09,1,25,1741.76,UPI,Social Media,Delivered,4.0,Yes
+ORD100324,CUST1061,Nikhil Patil,62,Male,Nagpur,Maharashtra,Silver,2026-04-02,2026-04-06,Home & Kitchen,932.44,2,10,1980.5,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100325,CUST1081,Sanjay Khan,53,Male,Nagpur,Maharashtra,Gold,2026-04-03,2026-04-06,Clothing,4743.06,3,10,15111.39,Cash on Delivery,Social Media,Delivered,5.0,No
+ORD100326,CUST1278,Ananya Shinde,29,Female,Delhi,Delhi,Bronze,2026-04-09,,Clothing,1752.22,1,20,1654.1,Wallet,Mobile App,Shipped,,No
+ORD100327,CUST1201,Pooja Verma,29,Female,Pune,Maharashtra,Bronze,2026-04-13,2026-04-16,Electronics,8912.03,1,5,9990.39,UPI,Website,Delivered,3.0,Yes
+ORD100328,CUST1273,Pooja Jadhav,27,Female,Delhi,Delhi,Gold,2026-04-15,2026-04-17,Clothing,1204.9,4,20,4549.7,UPI,Marketplace,Delivered,5.0,Yes
+ORD100329,CUST1029,Priya Gupta,31,Female,Jaipur,Rajasthan,Gold,2026-04-16,2026-04-21,Electronics,23218.69,1,10,24658.25,Credit Card,Website,Delivered,5.0,No
+ORD100330,CUST1115,Sneha Kulkarni,32,Female,Pune,Maharashtra,Bronze,2026-04-16,2026-04-21,Toys,414.97,1,0,489.66,Cash on Delivery,Mobile App,Delivered,4.0,Yes
+ORD100331,CUST1156,Arjun Khan,34,Male,Ahmedabad,Gujarat,Platinum,2026-04-16,2026-04-22,Clothing,1480.26,1,15,1484.7,UPI,Website,Delivered,5.0,No
+ORD100332,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2026-04-19,2026-04-22,Clothing,3333.83,1,25,2950.44,Wallet,Mobile App,Delivered,5.0,Yes
+ORD100333,CUST1058,Rahul Reddy,43,Male,Jaipur,Rajasthan,Silver,2026-04-20,2026-04-26,Beauty,236.92,2,0,559.13,UPI,Marketplace,Delivered,3.0,No
+ORD100334,CUST1085,Amit Khan,20,Male,Delhi,Delhi,Platinum,2026-04-20,2026-04-24,Home & Kitchen,9630.95,3,5,32388.88,Cash on Delivery,Mobile App,Delivered,4.0,No
+ORD100335,CUST1182,Riya Nair,34,Female,Mumbai,Maharashtra,Platinum,2026-04-22,,Electronics,38231.77,2,0,90226.98,UPI,Mobile App,Processing,,Yes
+ORD100336,CUST1298,Kavita Khan,40,Female,Bengaluru,Karnataka,Bronze,2026-04-29,,Beauty,2169.2,1,0,2559.66,Cash on Delivery,Website,Processing,,No
+ORD100337,CUST1187,Rohan Kulkarni,33,Male,Bengaluru,Karnataka,Gold,2026-05-05,,Books,271.34,4,25,960.54,Wallet,Marketplace,Returned,,No
+ORD100338,CUST1227,Priya Khan,61,Female,Hyderabad,Telangana,Silver,2026-05-06,2026-05-13,Books,489.65,1,5,548.9,UPI,Website,Delivered,4.0,Yes
+ORD100339,CUST1015,Suresh Gupta,23,Male,Jaipur,Rajasthan,Platinum,2026-05-09,,Clothing,1712.02,2,0,4040.37,Net Banking,Mobile App,Processing,,Yes
+ORD100340,CUST1189,Arjun Nair,61,Male,Mumbai,Maharashtra,Silver,2026-05-09,,Electronics,38948.55,2,0,91918.58,Net Banking,Marketplace,Cancelled,,Yes
+ORD100341,CUST1131,Ananya Jadhav,52,Female,Ahmedabad,Gujarat,Gold,2026-05-10,,Electronics,13294.5,1,10,14118.76,UPI,Mobile App,Shipped,,Yes
+ORD100342,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2026-05-11,,Clothing,4773.06,1,5,5350.6,Cash on Delivery,Mobile App,Cancelled,,Yes
+ORD100343,CUST1024,Riya Shinde,38,Female,Chennai,Tamil Nadu,Bronze,2026-05-13,,Home & Kitchen,3638.15,1,0,4293.02,UPI,Mobile App,Cancelled,,Yes
+ORD100344,CUST1264,Pooja Singh,58,Female,Hyderabad,Telangana,Bronze,2026-05-15,2026-05-16,Electronics,31460.72,2,20,59397.84,UPI,Marketplace,Delivered,5.0,No
+ORD100345,CUST1108,Aarav Patil,37,Male,Nagpur,Maharashtra,Gold,2026-05-16,,Electronics,43220.68,3,10,137701.09,UPI,Mobile App,Returned,,Yes
+ORD100346,CUST1195,Arjun Nair,46,Male,Chennai,Tamil Nadu,Silver,2026-05-18,2026-05-24,Electronics,28476.38,3,0,100806.39,UPI,Mobile App,Delivered,5.0,Yes
+ORD100347,CUST1159,Sneha Singh,35,Female,Nagpur,Maharashtra,Gold,2026-05-19,2026-05-26,Beauty,2097.07,5,20,9898.17,UPI,Marketplace,Delivered,4.0,Yes
+ORD100348,CUST1008,Vikram Kulkarni,31,Male,Ahmedabad,Gujarat,Bronze,2026-05-19,2026-05-23,Books,561.46,1,10,596.27,Debit Card,Website,Delivered,5.0,No
+ORD100349,CUST1103,Pooja Patil,60,Female,Delhi,Delhi,Bronze,2026-05-19,2026-05-22,Electronics,43177.03,5,15,216532.81,Debit Card,Marketplace,Delivered,4.0,No
+ORD100350,CUST1202,Ananya Verma,32,Female,Chennai,Tamil Nadu,Gold,2026-05-21,2026-05-26,Beauty,2848.93,1,15,2857.48,UPI,Website,Delivered,3.0,Yes
+ORD100351,CUST1060,Ananya Verma,30,Female,Nagpur,Maharashtra,Silver,2026-05-21,2026-05-28,Books,806.47,3,0,2854.9,Credit Card,Mobile App,Delivered,5.0,No
+ORD100352,CUST1026,Vikram Shinde,23,Male,Delhi,Delhi,Bronze,2026-05-25,2026-05-28,Sports,8975.09,4,10,38126.18,UPI,Marketplace,Delivered,5.0,No
+ORD100353,CUST1238,Suresh Deshmukh,33,Male,Mumbai,Maharashtra,Bronze,2026-05-25,2026-05-28,Electronics,5359.95,1,20,5059.79,Debit Card,Social Media,Delivered,4.0,Yes
+ORD100354,CUST1059,Vikram Nair,56,Male,Ahmedabad,Gujarat,Silver,2026-05-26,,Clothing,4294.35,1,10,4560.6,Net Banking,Marketplace,Processing,,Yes
+ORD100355,CUST1013,Neha Mehta,59,Female,Delhi,Delhi,Platinum,2026-05-26,,Home & Kitchen,8915.34,1,10,9468.09,UPI,Marketplace,Cancelled,,Yes
+ORD100356,CUST1274,Divya Shinde,64,Female,Kolkata,West Bengal,Silver,2026-05-28,2026-05-31,Clothing,519.68,1,15,521.24,UPI,Mobile App,Delivered,5.0,Yes
+ORD100357,CUST1139,Rahul Singh,37,Male,Nagpur,Maharashtra,Bronze,2026-05-29,2026-06-01,Home & Kitchen,3022.97,1,20,2853.68,UPI,Website,Delivered,3.0,Yes
+ORD100358,CUST1226,Rahul Khan,50,Male,Jaipur,Rajasthan,Silver,2026-05-31,2026-06-01,Electronics,23970.99,3,0,84857.3,UPI,Website,Delivered,5.0,Yes
+ORD100359,CUST1018,Sneha Gupta,56,Female,Bengaluru,Karnataka,Bronze,2026-05-31,2026-06-02,Beauty,483.42,1,10,513.39,UPI,Mobile App,Delivered,5.0,Yes
+ORD100360,CUST1110,Aarav Singh,43,Male,Kolkata,West Bengal,Silver,2026-06-01,,Electronics,13790.25,2,5,30917.74,UPI,Mobile App,Returned,,No
+ORD100361,CUST1174,Sanjay Gupta,60,Male,Kolkata,West Bengal,Gold,2026-06-01,2026-06-04,Sports,2707.81,1,15,2715.93,UPI,Marketplace,Delivered,4.0,No
+ORD100362,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2026-06-02,,Clothing,2058.6,1,0,2429.15,Credit Card,Mobile App,Shipped,,Yes
+ORD100363,CUST1109,Divya Khan,58,Female,Pune,Maharashtra,Silver,2026-06-03,2026-06-08,Clothing,3590.12,1,10,3812.71,UPI,Mobile App,Delivered,4.0,No
+ORD100364,CUST1299,Isha Singh,58,Female,Hyderabad,Telangana,Gold,2026-06-06,2026-06-13,Home & Kitchen,11948.0,1,5,13393.71,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100365,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2026-06-06,2026-06-11,Toys,660.26,1,10,701.2,Net Banking,Website,Delivered,4.0,No
+ORD100366,CUST1116,Meera Deshmukh,52,Female,Kolkata,West Bengal,Silver,2026-06-07,,Electronics,25644.34,1,10,27234.29,Credit Card,Mobile App,Shipped,,No
+ORD100367,CUST1024,Riya Shinde,38,Female,Chennai,Tamil Nadu,Bronze,2026-06-07,,Beauty,1825.13,1,0,2153.65,Debit Card,Mobile App,Shipped,,No
+ORD100368,CUST1098,Sanjay Joshi,43,Male,Ahmedabad,Gujarat,Platinum,2026-06-08,2026-06-13,Clothing,2343.48,1,10,2488.78,UPI,Mobile App,Delivered,5.0,Yes
+ORD100369,CUST1284,Riya Verma,37,Female,Kolkata,West Bengal,Bronze,2026-06-08,2026-06-09,Electronics,38865.03,2,0,91721.47,UPI,Mobile App,Delivered,2.0,Yes
+ORD100370,CUST1073,Rahul Gupta,50,Male,Ahmedabad,Gujarat,Platinum,2026-06-08,2026-06-11,Toys,2399.03,2,0,5661.71,Cash on Delivery,Website,Delivered,5.0,No
+ORD100371,CUST1010,Karan Reddy,47,Male,Delhi,Delhi,Gold,2026-06-09,,Electronics,8241.86,1,5,9239.13,Credit Card,Mobile App,Shipped,,Yes
+ORD100372,CUST1072,Kavita Mehta,62,Female,Kolkata,West Bengal,Bronze,2026-06-09,2026-06-14,Electronics,23388.27,1,15,23458.43,UPI,Marketplace,Delivered,4.0,No
+ORD100373,CUST1065,Kavita Joshi,19,Female,Bengaluru,Karnataka,Silver,2026-06-10,2026-06-17,Sports,4382.34,4,10,18616.18,UPI,Marketplace,Delivered,5.0,No
+ORD100374,CUST1049,Aarav Patil,64,Male,Mumbai,Maharashtra,Bronze,2026-06-11,2026-06-14,Toys,2674.45,2,15,5364.95,Cash on Delivery,Website,Delivered,5.0,No
+ORD100375,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2026-06-13,,Clothing,2475.59,1,10,2629.08,Net Banking,Website,Returned,,No
+ORD100376,CUST1136,Ananya Patil,48,Female,Pune,Maharashtra,Bronze,2026-06-16,2026-06-20,Toys,493.21,4,10,2095.16,Credit Card,Marketplace,Delivered,4.0,No
+ORD100377,CUST1175,Aarav Gupta,64,Male,Jaipur,Rajasthan,Bronze,2026-06-17,2026-06-24,Home & Kitchen,5060.21,1,20,4776.84,Debit Card,Mobile App,Delivered,3.0,No
+ORD100378,CUST1274,Divya Shinde,64,Female,Kolkata,West Bengal,Silver,2026-06-17,2026-06-18,Sports,1804.68,1,5,2023.05,UPI,Website,Delivered,5.0,No
+ORD100379,CUST1278,Ananya Shinde,29,Female,Delhi,Delhi,Bronze,2026-06-19,2026-06-24,Clothing,2224.14,5,20,10497.94,Cash on Delivery,Website,Delivered,5.0,No
+ORD100380,CUST1002,Isha Nair,65,Female,Nagpur,Maharashtra,Bronze,2026-06-19,2026-06-23,Clothing,634.34,1,20,598.82,Debit Card,Website,Delivered,5.0,No
+ORD100381,CUST1135,Karan Kulkarni,65,Male,Hyderabad,Telangana,Silver,2026-06-19,2026-06-26,Books,806.14,2,15,1617.12,Cash on Delivery,Marketplace,Delivered,4.0,Yes
+ORD100382,CUST1073,Rahul Gupta,50,Male,Ahmedabad,Gujarat,Platinum,2026-06-20,2026-06-21,Electronics,9396.26,4,0,44350.35,UPI,Mobile App,Delivered,5.0,Yes
+ORD100383,CUST1191,Rahul Singh,43,Male,Ahmedabad,Gujarat,Silver,2026-06-22,2026-06-25,Clothing,3953.53,1,15,3965.39,Debit Card,Marketplace,Delivered,5.0,Yes
+ORD100384,CUST1067,Vikram Iyer,35,Male,Chennai,Tamil Nadu,Bronze,2026-06-22,2026-06-26,Beauty,2268.33,2,10,4817.93,Wallet,Mobile App,Delivered,3.0,No
+ORD100385,CUST1066,Riya Jadhav,20,Female,Jaipur,Rajasthan,Platinum,2026-06-23,2026-06-25,Clothing,4251.96,1,10,4515.58,UPI,Marketplace,Delivered,4.0,Yes
+ORD100386,CUST1227,Priya Khan,61,Female,Hyderabad,Telangana,Silver,2026-06-24,2026-06-30,Toys,2626.3,2,5,5888.16,UPI,Website,Delivered,4.0,Yes
+ORD100387,CUST1017,Rohan Iyer,53,Male,Mumbai,Maharashtra,Bronze,2026-06-24,2026-06-28,Beauty,3145.2,1,5,3525.77,UPI,Social Media,Delivered,2.0,Yes
+ORD100388,CUST1125,Sanjay Shinde,27,Male,Jaipur,Rajasthan,Bronze,2026-06-24,2026-07-01,Toys,1700.75,2,5,3813.08,UPI,Mobile App,Delivered,4.0,No
+ORD100389,CUST1185,Sneha Joshi,29,Female,Hyderabad,Telangana,Gold,2026-06-25,2026-07-02,Electronics,16930.55,3,10,53940.73,Net Banking,Website,Delivered,2.0,No
+ORD100390,CUST1034,Sanjay Patil,48,Male,Ahmedabad,Gujarat,Gold,2026-06-27,,Beauty,3128.5,2,15,6275.77,Cash on Delivery,Website,Processing,,No
+ORD100391,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2026-06-27,,Books,391.19,1,5,438.52,Cash on Delivery,Website,Processing,,No
+ORD100392,CUST1113,Divya Verma,58,Female,Chennai,Tamil Nadu,Platinum,2026-06-28,,Sports,915.44,2,20,1728.35,Cash on Delivery,Mobile App,Cancelled,,Yes
+ORD100393,CUST1209,Priya Patil,31,Female,Nagpur,Maharashtra,Bronze,2026-06-29,,Toys,1744.1,3,20,4939.29,UPI,Website,Returned,,Yes
+ORD100394,CUST1108,Aarav Patil,37,Male,Nagpur,Maharashtra,Gold,2026-07-01,,Books,465.06,2,0,1097.54,UPI,Website,Shipped,,No
+ORD100395,CUST1117,Isha Jadhav,46,Female,Hyderabad,Telangana,Gold,2026-07-02,2026-07-05,Electronics,42034.36,1,20,39680.44,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100396,CUST1016,Meera Mehta,42,Female,Bengaluru,Karnataka,Bronze,2026-07-02,,Electronics,17911.76,1,10,19022.29,UPI,Mobile App,Processing,,Yes
+ORD100397,CUST1252,Arjun Deshmukh,20,Male,Chennai,Tamil Nadu,Bronze,2026-07-03,2026-07-10,Electronics,10930.55,1,5,12253.15,Debit Card,Mobile App,Delivered,4.0,Yes
+ORD100398,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2026-07-05,2026-07-09,Clothing,493.2,3,0,1745.93,UPI,Website,Delivered,5.0,No
+ORD100399,CUST1070,Nikhil Jadhav,35,Male,Mumbai,Maharashtra,Bronze,2026-07-05,,Beauty,885.2,2,10,1880.16,Credit Card,Website,Cancelled,,Yes
+ORD100400,CUST1294,Pooja Sharma,37,Female,Bengaluru,Karnataka,Gold,2026-07-06,,Books,173.69,2,25,307.43,Cash on Delivery,Mobile App,Cancelled,,Yes
+ORD100401,CUST1011,Ananya Joshi,55,Female,Nagpur,Maharashtra,Gold,2026-07-09,,Toys,1188.79,1,0,1402.77,Credit Card,Mobile App,Cancelled,,Yes
+ORD100402,CUST1111,Rohan Singh,34,Male,Pune,Maharashtra,Silver,2026-07-10,2026-07-14,Electronics,36834.92,2,15,73890.85,Credit Card,Marketplace,Delivered,4.0,Yes
+ORD100403,CUST1161,Meera Deshmukh,21,Female,Chennai,Tamil Nadu,Silver,2026-07-11,2026-07-18,Books,463.71,1,20,437.74,UPI,Website,Delivered,5.0,Yes
+ORD100404,CUST1274,Divya Shinde,64,Female,Kolkata,West Bengal,Silver,2026-07-12,,Electronics,27070.25,2,10,57497.21,UPI,Marketplace,Returned,,No
+ORD100405,CUST1109,Divya Khan,58,Female,Pune,Maharashtra,Silver,2026-07-12,,Clothing,4148.43,1,0,4895.15,Net Banking,Website,Cancelled,,No
+ORD100406,CUST1106,Amit Gupta,30,Male,Pune,Maharashtra,Platinum,2026-07-13,2026-07-15,Beauty,2400.55,1,10,2549.38,Net Banking,Website,Delivered,5.0,No
+ORD100407,CUST1169,Meera Reddy,48,Female,Kolkata,West Bengal,Silver,2026-07-15,,Electronics,32829.4,3,10,104594.47,Net Banking,Mobile App,Returned,,No
+ORD100408,CUST1054,Meera Joshi,49,Female,Bengaluru,Karnataka,Platinum,2026-07-15,2026-07-21,Clothing,3576.28,1,10,3798.01,UPI,Mobile App,Delivered,5.0,Yes
+ORD100409,CUST1119,Priya Verma,37,Female,Jaipur,Rajasthan,Silver,2026-07-16,,Electronics,17876.42,1,0,21094.18,UPI,Marketplace,Processing,,No
+ORD100410,CUST1097,Karan Gupta,50,Male,Kolkata,West Bengal,Bronze,2026-07-16,2026-07-17,Clothing,1938.05,1,5,2172.55,Net Banking,Mobile App,Delivered,4.0,No
+ORD100411,CUST1239,Karan Shinde,63,Male,Nagpur,Maharashtra,Silver,2026-07-16,,Beauty,2226.86,1,0,2627.69,UPI,Website,Shipped,,No
+ORD100412,CUST1135,Karan Kulkarni,65,Male,Hyderabad,Telangana,Silver,2026-07-20,2026-07-22,Books,761.8,1,15,764.09,UPI,Marketplace,Delivered,5.0,No
+ORD100413,CUST1121,Riya Sharma,31,Female,Mumbai,Maharashtra,Gold,2026-07-21,2026-07-28,Electronics,26715.42,5,15,133977.83,Credit Card,Mobile App,Delivered,3.0,No
+ORD100414,CUST1125,Sanjay Shinde,27,Male,Jaipur,Rajasthan,Bronze,2026-07-23,2026-07-26,Books,290.0,3,20,821.28,UPI,Social Media,Delivered,5.0,No
+ORD100415,CUST1036,Amit Patil,18,Male,Pune,Maharashtra,Platinum,2026-07-23,,Electronics,2848.27,1,10,3024.86,UPI,Website,Processing,,No
+ORD100416,CUST1135,Karan Kulkarni,65,Male,Hyderabad,Telangana,Silver,2026-07-25,2026-07-31,Clothing,1975.97,1,15,1981.9,UPI,Marketplace,Delivered,4.0,Yes
+ORD100417,CUST1091,Ananya Patil,59,Female,Delhi,Delhi,Gold,2026-07-25,2026-07-31,Sports,6436.64,1,0,7595.24,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100418,CUST1183,Amit Gupta,61,Male,Kolkata,West Bengal,Gold,2026-07-29,2026-08-03,Home & Kitchen,8180.11,1,5,9169.9,UPI,Website,Delivered,5.0,No
+ORD100419,CUST1138,Pooja Jadhav,55,Female,Pune,Maharashtra,Silver,2026-07-29,2026-08-04,Beauty,1838.66,4,25,6508.86,UPI,Website,Delivered,4.0,No
+ORD100420,CUST1023,Meera Nair,49,Female,Pune,Maharashtra,Silver,2026-07-30,,Toys,283.39,1,25,250.8,UPI,Website,Returned,,Yes
+ORD100421,CUST1179,Riya Joshi,43,Female,Hyderabad,Telangana,Bronze,2026-07-30,2026-08-06,Home & Kitchen,10638.9,2,0,25107.8,Credit Card,Marketplace,Delivered,4.0,No
+ORD100422,CUST1096,Suresh Shinde,30,Male,Chennai,Tamil Nadu,Silver,2026-07-30,2026-08-01,Home & Kitchen,492.84,1,0,581.55,Credit Card,Mobile App,Delivered,4.0,Yes
+ORD100423,CUST1240,Riya Khan,55,Female,Bengaluru,Karnataka,Bronze,2026-08-04,2026-08-07,Clothing,1308.42,1,5,1466.74,Debit Card,Mobile App,Delivered,3.0,Yes
+ORD100424,CUST1012,Divya Kulkarni,40,Female,Kolkata,West Bengal,Platinum,2026-08-06,2026-08-13,Sports,5551.5,2,10,11791.39,UPI,Social Media,Delivered,5.0,Yes
+ORD100425,CUST1293,Rohan Nair,33,Male,Nagpur,Maharashtra,Platinum,2026-08-06,2026-08-12,Home & Kitchen,5824.09,3,5,19586.41,UPI,Website,Delivered,3.0,No
+ORD100426,CUST1294,Pooja Sharma,37,Female,Bengaluru,Karnataka,Gold,2026-08-07,2026-08-09,Home & Kitchen,7030.95,1,5,7881.69,Credit Card,Mobile App,Delivered,5.0,No
+ORD100427,CUST1138,Pooja Jadhav,55,Female,Pune,Maharashtra,Silver,2026-08-08,,Books,251.42,1,25,222.51,Net Banking,Website,Shipped,,Yes
+ORD100428,CUST1196,Ananya Joshi,47,Female,Bengaluru,Karnataka,Bronze,2026-08-09,2026-08-13,Beauty,1556.97,4,0,7348.9,Credit Card,Mobile App,Delivered,5.0,No
+ORD100429,CUST1235,Divya Kulkarni,22,Female,Kolkata,West Bengal,Bronze,2026-08-09,,Home & Kitchen,676.15,1,0,797.86,UPI,Social Media,Cancelled,,Yes
+ORD100430,CUST1288,Neha Deshmukh,23,Female,Bengaluru,Karnataka,Bronze,2026-08-12,2026-08-18,Home & Kitchen,1668.28,2,0,3937.14,Wallet,Social Media,Delivered,4.0,No
+ORD100431,CUST1028,Suresh Singh,25,Male,Mumbai,Maharashtra,Silver,2026-08-16,2026-08-17,Beauty,608.73,1,5,682.39,Wallet,Mobile App,Delivered,3.0,Yes
+ORD100432,CUST1169,Meera Reddy,48,Female,Kolkata,West Bengal,Silver,2026-08-17,,Books,501.3,1,0,591.53,UPI,Mobile App,Shipped,,No
+ORD100433,CUST1163,Rahul Gupta,27,Male,Hyderabad,Telangana,Silver,2026-08-17,2026-08-22,Electronics,15814.76,2,10,33590.55,UPI,Social Media,Delivered,4.0,No
+ORD100434,CUST1086,Priya Iyer,61,Female,Ahmedabad,Gujarat,Bronze,2026-08-18,2026-08-19,Home & Kitchen,7218.94,2,5,16184.86,UPI,Mobile App,Delivered,5.0,No
+ORD100435,CUST1238,Suresh Deshmukh,33,Male,Mumbai,Maharashtra,Bronze,2026-08-19,2026-08-21,Clothing,830.41,3,20,2351.72,Debit Card,Website,Delivered,4.0,No
+ORD100436,CUST1183,Amit Gupta,61,Male,Kolkata,West Bengal,Gold,2026-08-23,,Toys,937.02,1,0,1105.68,UPI,Mobile App,Cancelled,,No
+ORD100437,CUST1064,Meera Singh,29,Female,Hyderabad,Telangana,Platinum,2026-08-24,,Beauty,557.42,1,25,493.32,Credit Card,Marketplace,Shipped,,No
+ORD100438,CUST1261,Sneha Kulkarni,33,Female,Bengaluru,Karnataka,Silver,2026-08-24,2026-08-26,Books,423.89,4,0,2000.76,Cash on Delivery,Marketplace,Delivered,5.0,No
+ORD100439,CUST1159,Sneha Singh,35,Female,Nagpur,Maharashtra,Gold,2026-08-26,,Electronics,18657.53,1,0,22015.89,UPI,Social Media,Cancelled,,No
+ORD100440,CUST1010,Karan Reddy,47,Male,Delhi,Delhi,Gold,2026-08-27,,Electronics,3237.67,2,0,7640.9,Debit Card,Marketplace,Processing,,Yes
+ORD100441,CUST1248,Nikhil Jadhav,53,Male,Ahmedabad,Gujarat,Silver,2026-08-28,2026-08-31,Toys,1728.15,1,15,1733.33,UPI,Mobile App,Delivered,4.0,No
+ORD100442,CUST1223,Sneha Singh,50,Female,Kolkata,West Bengal,Bronze,2026-08-28,,Beauty,2317.11,1,0,2734.19,UPI,Marketplace,Returned,,No
+ORD100443,CUST1291,Amit Joshi,41,Male,Ahmedabad,Gujarat,Bronze,2026-08-31,2026-09-07,Electronics,7018.36,1,0,8281.66,Cash on Delivery,Website,Delivered,5.0,Yes
+ORD100444,CUST1283,Aarav Mehta,23,Male,Jaipur,Rajasthan,Bronze,2026-08-31,2026-09-01,Home & Kitchen,5767.1,2,10,12249.32,UPI,Marketplace,Delivered,4.0,No
+ORD100445,CUST1048,Kavita Nair,33,Female,Bengaluru,Karnataka,Gold,2026-09-04,2026-09-08,Electronics,29461.96,1,15,29550.35,UPI,Mobile App,Delivered,4.0,No
+ORD100446,CUST1233,Riya Singh,44,Female,Ahmedabad,Gujarat,Gold,2026-09-06,2026-09-07,Clothing,664.96,1,20,627.72,UPI,Mobile App,Delivered,3.0,Yes
+ORD100447,CUST1119,Priya Verma,37,Female,Jaipur,Rajasthan,Silver,2026-09-10,2026-09-15,Clothing,4601.26,1,25,4072.12,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100448,CUST1147,Kavita Singh,51,Female,Chennai,Tamil Nadu,Gold,2026-09-11,,Electronics,42170.67,1,5,47273.32,UPI,Marketplace,Returned,,Yes
+ORD100449,CUST1232,Kavita Mehta,26,Female,Chennai,Tamil Nadu,Bronze,2026-09-15,2026-09-19,Home & Kitchen,3192.9,2,15,6404.96,UPI,Mobile App,Delivered,3.0,No
+ORD100450,CUST1173,Riya Deshmukh,38,Female,Kolkata,West Bengal,Platinum,2026-09-15,2026-09-21,Books,525.74,1,20,496.3,UPI,Social Media,Delivered,3.0,No
+ORD100451,CUST1173,Riya Deshmukh,38,Female,Kolkata,West Bengal,Platinum,2026-09-19,2026-09-20,Electronics,41788.93,1,0,49310.94,Debit Card,Marketplace,Delivered,2.0,No
+ORD100452,CUST1052,Ananya Nair,21,Female,Hyderabad,Telangana,Bronze,2026-09-20,2026-09-24,Clothing,4551.45,3,0,16112.13,UPI,Website,Delivered,5.0,Yes
+ORD100453,CUST1153,Meera Deshmukh,61,Female,Hyderabad,Telangana,Bronze,2026-09-21,2026-09-28,Books,704.87,2,0,1663.49,Cash on Delivery,Website,Delivered,4.0,No
+ORD100454,CUST1157,Pooja Joshi,24,Female,Ahmedabad,Gujarat,Bronze,2026-09-23,2026-09-28,Home & Kitchen,1539.53,4,20,5813.27,Credit Card,Website,Delivered,4.0,Yes
+ORD100455,CUST1253,Vikram Verma,29,Male,Delhi,Delhi,Bronze,2026-09-24,,Toys,554.76,1,0,654.62,Cash on Delivery,Mobile App,Returned,,No
+ORD100456,CUST1157,Pooja Joshi,24,Female,Ahmedabad,Gujarat,Bronze,2026-09-25,2026-09-29,Books,159.3,1,0,187.97,Cash on Delivery,Mobile App,Delivered,3.0,Yes
+ORD100457,CUST1170,Amit Joshi,60,Male,Kolkata,West Bengal,Gold,2026-09-28,,Sports,1045.78,2,15,2097.83,Net Banking,Website,Cancelled,,No
+ORD100458,CUST1001,Suresh Deshmukh,40,Male,Nagpur,Maharashtra,Bronze,2026-09-29,,Sports,7451.6,1,10,7913.6,UPI,Mobile App,Returned,,Yes
+ORD100459,CUST1091,Ananya Patil,59,Female,Delhi,Delhi,Gold,2026-09-29,2026-10-01,Clothing,1738.83,3,0,6155.46,UPI,Mobile App,Delivered,4.0,No
+ORD100460,CUST1238,Suresh Deshmukh,33,Male,Mumbai,Maharashtra,Bronze,2026-10-02,2026-10-04,Sports,6654.1,2,10,14133.31,UPI,Mobile App,Delivered,4.0,Yes
+ORD100461,CUST1014,Rahul Mehta,21,Male,Nagpur,Maharashtra,Platinum,2026-10-02,2026-10-06,Clothing,4456.77,1,0,5258.99,Credit Card,Website,Delivered,4.0,No
+ORD100462,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2026-10-05,2026-10-07,Beauty,203.27,4,5,911.46,Cash on Delivery,Website,Delivered,4.0,No
+ORD100463,CUST1264,Pooja Singh,58,Female,Hyderabad,Telangana,Bronze,2026-10-07,2026-10-09,Home & Kitchen,2935.98,5,0,17322.28,Credit Card,Website,Delivered,3.0,No
+ORD100464,CUST1102,Suresh Jadhav,51,Male,Ahmedabad,Gujarat,Bronze,2026-10-08,2026-10-11,Electronics,21623.1,1,25,19136.44,UPI,Website,Delivered,4.0,No
+ORD100465,CUST1090,Nikhil Singh,29,Male,Kolkata,West Bengal,Silver,2026-10-09,2026-10-11,Toys,2282.46,3,10,7271.92,UPI,Website,Delivered,4.0,Yes
+ORD100466,CUST1225,Pooja Mehta,57,Female,Kolkata,West Bengal,Silver,2026-10-13,2026-10-16,Home & Kitchen,7831.76,2,5,17558.81,Credit Card,Mobile App,Delivered,1.0,No
+ORD100467,CUST1059,Vikram Nair,56,Male,Ahmedabad,Gujarat,Silver,2026-10-13,2026-10-18,Home & Kitchen,4017.35,2,15,8058.8,UPI,Mobile App,Delivered,4.0,No
+ORD100468,CUST1179,Riya Joshi,43,Female,Hyderabad,Telangana,Bronze,2026-10-14,2026-10-15,Home & Kitchen,3177.98,2,15,6375.03,Credit Card,Website,Delivered,2.0,No
+ORD100469,CUST1028,Suresh Singh,25,Male,Mumbai,Maharashtra,Silver,2026-10-18,,Toys,2863.86,1,0,3379.35,Net Banking,Website,Processing,,No
+ORD100470,CUST1000,Divya Jadhav,60,Female,Hyderabad,Telangana,Silver,2026-10-18,2026-10-19,Beauty,1527.06,3,0,5405.79,Cash on Delivery,Mobile App,Delivered,5.0,No
+ORD100471,CUST1117,Isha Jadhav,46,Female,Hyderabad,Telangana,Gold,2026-10-19,,Sports,8415.57,3,20,23832.89,UPI,Website,Shipped,,Yes
+ORD100472,CUST1256,Ananya Gupta,65,Female,Delhi,Delhi,Bronze,2026-10-20,2026-10-21,Home & Kitchen,9747.13,3,10,31054.36,Credit Card,Website,Delivered,4.0,Yes
+ORD100473,CUST1056,Suresh Jadhav,28,Male,Ahmedabad,Gujarat,Gold,2026-10-23,,Electronics,21418.54,2,0,50547.75,Net Banking,Website,Shipped,,No
+ORD100474,CUST1078,Kavita Mehta,18,Female,Pune,Maharashtra,Silver,2026-10-24,2026-10-31,Sports,5544.38,1,5,6215.25,UPI,Website,Delivered,5.0,Yes
+ORD100475,CUST1213,Priya Gupta,56,Female,Kolkata,West Bengal,Platinum,2026-10-27,,Electronics,5901.91,1,20,5571.4,UPI,Mobile App,Returned,,Yes
+ORD100476,CUST1144,Aarav Gupta,26,Male,Pune,Maharashtra,Bronze,2026-10-27,2026-10-29,Sports,4410.32,1,25,3903.13,Debit Card,Social Media,Delivered,5.0,Yes
+ORD100477,CUST1293,Rohan Nair,33,Male,Nagpur,Maharashtra,Platinum,2026-11-01,,Clothing,2448.18,1,20,2311.08,Credit Card,Social Media,Cancelled,,No
+ORD100478,CUST1187,Rohan Kulkarni,33,Male,Bengaluru,Karnataka,Gold,2026-11-04,2026-11-05,Home & Kitchen,9640.7,2,0,22752.05,UPI,Mobile App,Delivered,5.0,No
+ORD100479,CUST1032,Rahul Iyer,64,Male,Jaipur,Rajasthan,Silver,2026-11-04,2026-11-06,Sports,8575.02,3,10,27320.01,UPI,Website,Delivered,5.0,Yes
+ORD100480,CUST1019,Kavita Khan,39,Female,Bengaluru,Karnataka,Silver,2026-11-04,,Beauty,2354.2,1,25,2083.47,Debit Card,Website,Returned,,No
+ORD100481,CUST1168,Rohan Deshmukh,64,Male,Hyderabad,Telangana,Bronze,2026-11-04,,Books,572.35,5,10,3039.18,Debit Card,Mobile App,Processing,,Yes
+ORD100482,CUST1156,Arjun Khan,34,Male,Ahmedabad,Gujarat,Platinum,2026-11-07,,Electronics,15235.75,1,0,17978.18,Cash on Delivery,Social Media,Processing,,No
+ORD100483,CUST1228,Meera Jadhav,30,Female,Bengaluru,Karnataka,Silver,2026-11-10,2026-11-11,Sports,4433.79,1,5,4970.28,UPI,Mobile App,Delivered,5.0,No
+ORD100484,CUST1142,Isha Jadhav,23,Female,Bengaluru,Karnataka,Silver,2026-11-13,,Electronics,6696.01,2,25,11851.94,UPI,Mobile App,Cancelled,,Yes
+ORD100485,CUST1217,Aarav Jadhav,39,Male,Delhi,Delhi,Gold,2026-11-14,2026-11-18,Sports,3722.56,3,5,12518.97,Credit Card,Mobile App,Delivered,5.0,Yes
+ORD100486,CUST1038,Rahul Patil,32,Male,Kolkata,West Bengal,Gold,2026-11-17,2026-11-20,Clothing,2686.32,3,5,9034.09,UPI,Social Media,Delivered,5.0,No
+ORD100487,CUST1062,Kavita Patil,39,Female,Nagpur,Maharashtra,Bronze,2026-11-18,,Clothing,3280.33,2,5,7354.5,Debit Card,Mobile App,Cancelled,,No
+ORD100488,CUST1287,Aarav Mehta,18,Male,Mumbai,Maharashtra,Platinum,2026-11-20,2026-11-23,Toys,2789.11,1,20,2632.92,UPI,Mobile App,Delivered,4.0,No
+ORD100489,CUST1058,Rahul Reddy,43,Male,Jaipur,Rajasthan,Silver,2026-11-21,2026-11-25,Beauty,2524.51,2,10,5362.06,UPI,Social Media,Delivered,3.0,Yes
+ORD100490,CUST1173,Riya Deshmukh,38,Female,Kolkata,West Bengal,Platinum,2026-11-22,,Beauty,2975.7,4,15,11938.51,Cash on Delivery,Mobile App,Processing,,Yes
+ORD100491,CUST1084,Rohan Mehta,36,Male,Chennai,Tamil Nadu,Bronze,2026-11-22,2026-11-23,Electronics,44973.47,3,0,159206.08,UPI,Mobile App,Delivered,4.0,Yes
+ORD100492,CUST1280,Rahul Reddy,25,Male,Mumbai,Maharashtra,Gold,2026-11-24,2026-12-01,Clothing,2209.19,1,0,2606.84,Net Banking,Marketplace,Delivered,4.0,No
+ORD100493,CUST1116,Meera Deshmukh,52,Female,Kolkata,West Bengal,Silver,2026-11-27,,Books,759.39,1,25,672.06,Credit Card,Mobile App,Processing,,Yes
+ORD100494,CUST1056,Suresh Jadhav,28,Male,Ahmedabad,Gujarat,Gold,2026-11-27,2026-12-01,Beauty,1979.26,1,0,2335.53,Credit Card,Marketplace,Delivered,5.0,No
+ORD100495,CUST1081,Sanjay Khan,53,Male,Nagpur,Maharashtra,Gold,2026-11-28,2026-12-05,Home & Kitchen,2990.39,1,15,2999.36,Cash on Delivery,Marketplace,Delivered,4.0,Yes
+ORD100496,CUST1142,Isha Jadhav,23,Female,Bengaluru,Karnataka,Silver,2026-11-28,2026-12-05,Sports,953.26,3,10,3037.09,Credit Card,Mobile App,Delivered,4.0,No
+ORD100497,CUST1279,Neha Mehta,37,Female,Chennai,Tamil Nadu,Bronze,2026-11-28,2026-12-03,Sports,1927.47,1,20,1819.53,Credit Card,Marketplace,Delivered,2.0,No
+ORD100498,CUST1117,Isha Jadhav,46,Female,Hyderabad,Telangana,Gold,2026-12-01,,Clothing,2457.47,2,10,5219.67,Debit Card,Marketplace,Shipped,,Yes
+ORD100499,CUST1211,Isha Shinde,44,Female,Bengaluru,Karnataka,Silver,2026-12-01,2026-12-03,Toys,2641.63,1,0,3117.12,Debit Card,Website,Delivered,4.0,No
